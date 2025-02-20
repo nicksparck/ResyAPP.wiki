@@ -1,10 +1,11 @@
-###Arquitectura de sistemas 2
+### ResyAPP
 
 |integrantes | correo |Rol|
 | - | - | - |
 | Juan Manuel Bolivar Mojica |jbolivarm2@ucentral.edu.co|Desarrollador|
 | Nicolás Cruz Capella  | ncruzc2@ucentral.edu.co |Desarrollador|
 
-###DESCRIPCIÓN DEL PRODUCTO
-Desarrollar una aplicación móvil para el uso de los meseros y administradores, usada para administrar los recursos alimenticios y no alimenticios de un restaurante de hamburguesas, que permite gestionar el menú, el inventario y el sistema de facturación de dicho menú.
+### DESCRIPCIÓN DEL PRODUCTO
+
+Es una aplicación móvil diseñada para la gestión  de un restaurante de hamburguesas, permitiendo a los usuarios administrar el menú, controlar el inventario de insumos alimenticios y no alimenticios, y gestionar el sistema de facturación.
 
