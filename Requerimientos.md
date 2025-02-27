@@ -2,5 +2,6 @@
 
 Descripcion de las funcionalidades
 
-| Código | Descripción | Rol | Usuario Funcional |
+| Código |Nombre Usuario |  Descripción | Rol | Usuario Funcional |
+| - | - | - | - | - |
 
