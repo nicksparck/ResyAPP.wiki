@@ -1,1 +1,4 @@
-##REQUERIMIENTOS FUNCIONALES
+## REQUERIMIENTOS FUNCIONALES
+
+Descripcion de las funcionalidades
+
