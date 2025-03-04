@@ -34,6 +34,6 @@
 ## 4. Gestión de Facturación
 | Código | Nombre Requerimiento | Descripción | Rol | Usuario Funcional |
 | - | - | - | - | - |
-| RQ-4.1 | Sistema de facturación | La aplicación debe generar facturas al registrar ventas, detallando los productos vendidos, sus precios y los descuentos aplicados si lo ameritan. | @user | @user |
-| RQ-4.2 | Actualización Automática del Inventario | Al procesar una orden, el sistema debe descontar automáticamente los ingredientes utilizados del inventario. | @user | @user |
+| RQ-4.1 | Sistema de facturación | La aplicación debe generar facturas al registrar ventas, detallando los productos vendidos, sus precios y los descuentos aplicados si lo ameritan. | @user | Mesero |
+| RQ-4.2 | Actualización Automática del Inventario | Al procesar una orden, el sistema debe descontar automáticamente los ingredientes utilizados del inventario. | @user | Sistema |
 
