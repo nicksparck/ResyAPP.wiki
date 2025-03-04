@@ -2,6 +2,7 @@
 
 Descripcion de las funcionalidades
 ## Requerimiento 1: Gestión de Usuarios
+
 | Código | Nombre Requerimiento | Descripción | Rol | Usuario Funcional |
 | - | - | - | - | - |
 | RQ-01 | Creación del Primer Administrador | Cuando la aplicación se abre por primera vez, el sistema pedirá la creación del primer usuario, que será automáticamente un administrador. Solo un administrador puede crear nuevos perfiles, asegurando que haya un control sobre quién accede al sistema. Para registrar a un administrador se necesitan los siguientes Datos Nombre, Apellido, cédula, Nombre de usuario, Contraseña.El sistema permitirá como máximo la existencia de tres administradores. Si ya existen tres, no se podrá registrar uno nuevo a menos que se elimine a uno de los actuales. | @user | Administrador |
