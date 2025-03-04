@@ -4,6 +4,7 @@
 | - | - | - |
 | Juan Manuel Bolivar Mojica |jbolivarm2@ucentral.edu.co|Desarrollador|
 | Nicolás Cruz Capella  | ncruzc2@ucentral.edu.co |Desarrollador|
+| Vinni | vinni9@gmail.com | Asesor |
 
 ### DESCRIPCIÓN DEL PRODUCTO
 
