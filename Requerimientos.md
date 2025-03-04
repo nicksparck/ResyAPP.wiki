@@ -19,7 +19,7 @@
 | RQ-2.2 | Agregar Productos al Menú | Los administradores pueden agregar nuevos productos al menú. Para ello, deben ingresar el nombre del producto, su descripción, el precio y los ingredientes necesarios.  |@user  | Administrador |
 | RQ-2.3 |  Eliminación y Modificación de Productos del Menú  | El administrador puede eliminar productos del menú o modificar su información, como precio, descripción o ingredientes asociados. | @user | Administrador |
 | RQ-2.4 | Generación de Reporte del Menú | La aplicación debe generar un reporte con la lista de productos del menú, incluyendo su disponibilidad y los ingredientes requeridos para cada uno.  | @user | Mesero |
-| RQ-2.5 | Notificación de Disponibilidad de Combos | Si un combo no puede prepararse por falta de ingredientes en el inventario, el sistema debe notificar  al administrador qué ingrediente falta y preguntar si se desea continuar con la orden sin dicho ingrediente. | @user | Administrador |
+| RQ-2.5 | Notificación de Disponibilidad de Combos | Si un combo no puede prepararse por falta de ingredientes en el inventario, el sistema debe notificar  al administrador qué ingrediente falta y preguntar si se desea continuar con la orden sin dicho ingrediente. | @user | Mesero |
 | RQ-2.6 | Modificación de Combos | Los meseros podrán visualizar los ingredientes de los combos y modificar los ingredientes, en caso de que el usuario desee agregar un nuevo ingrediente o eliminar algún ingrediente del combo | @user | Mesero |
 
 ## 3. Gestión de Inventario
