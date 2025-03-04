@@ -25,11 +25,11 @@
 ## 3. Gestión de Inventario
 | Código | Nombre Requerimiento | Descripción | Rol | Usuario Funcional |
 | - | - | - | - | - |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+| RQ-3.1 | | | | |
+|RQ-3.2 | | | | |
+| RQ-3.3 | | | | |
+| RQ-3.4 | | | | |
+| RQ-3.5 | | | | |
 
 ## 4. Gestión de Facturación
 | Código | Nombre Requerimiento | Descripción | Rol | Usuario Funcional |
