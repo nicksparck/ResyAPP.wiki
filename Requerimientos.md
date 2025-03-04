@@ -1,6 +1,5 @@
 # REQUERIMIENTOS FUNCIONALES
 
-Descripción de las funcionalidades
 ## 1. Gestión de Usuarios
 | Código | Nombre Requerimiento | Descripción | Rol | Usuario Funcional |
 | - | - | - | - | - |
