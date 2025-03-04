@@ -23,5 +23,18 @@ Descripción de las funcionalidades
 | RQ-2.5 | Notificación de Disponibilidad de Combos | Si un combo no puede prepararse por falta de ingredientes en el inventario, el sistema debe notificar  al administrador qué ingrediente falta y preguntar si se desea continuar con la orden sin dicho ingrediente. | @user | Administrador |
 | RQ-2.6 | Modificación de Combos | Los meseros podrán visualizar los ingredientes de los combos y modificar los ingredientes, en caso de que el usuario desee agregar un nuevo ingrediente o eliminar algún ingrediente del combo | @user | Mesero |
 
+## 3. Gestión de Inventario
+| Código | Nombre Requerimiento | Descripción | Rol | Usuario Funcional |
+| - | - | - | - | - |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
 
+## 4. Gestión de Facturación
+| Código | Nombre Requerimiento | Descripción | Rol | Usuario Funcional |
+| - | - | - | - | - |
+| RQ-4.1 | Sistema de facturación | La aplicación debe generar facturas al registrar ventas, detallando los productos vendidos, sus precios y los descuentos aplicados si lo ameritan. | @user | @user |
+| RQ-4.2 | Actualización Automática del Inventario | Al procesar una orden, el sistema debe descontar automáticamente los ingredientes utilizados del inventario. | @user | @user |
 
