@@ -5,7 +5,7 @@
 | - | - | - | - | - |
 | RQ-1.1 | Creación del Primer Administrador | Cuando la aplicación se abre por primera vez, el sistema pedirá la creación del primer usuario, que será automáticamente un administrador. Solo un administrador puede crear nuevos perfiles, asegurando que haya un control sobre quién accede al sistema. Para registrar a un administrador se necesitan los siguientes Datos Nombre, Apellido, cédula, Nombre de usuario, Contraseña. Él sistema permitirá como máximo la existencia de tres administradores. Si ya existen tres, no se podrá registrar uno nuevo a menos que se elimine a uno de los actuales. | @user | Administrador |
 | RQ-1.2 |Registro de Mesero y Administradores | Los administradores son los únicos que pueden registrar nuevos usuarios en el sistema. Para ello, deberán ingresar la información básica del mesero o del nuevo administrador (Nombre, Apellido, Cédula, nombre de usuario, rol  y contraseña). Una vez registrado, el mesero podrá iniciar sesión y comenzar a operar dentro de la aplicación. | @user | Administrador |
-| RQ-1.3 | Autenticación de Usuarios | Cada mesero o administrador deberá iniciar sesión con su usuario y contraseña. Si las credenciales son correctas, accederán a la aplicación. En caso de error, se mostrará un mensaje indicando que los datos ingresados no son válidos y le pedirá volver a intentar. | Administrador| @user |
+| RQ-1.3 | Autenticación de Usuarios | Cada mesero o administrador deberá iniciar sesión con su usuario y contraseña. Si las credenciales son correctas, accederán a la aplicación. En caso de error, se mostrará un mensaje indicando que los datos ingresados no son válidos y le pedirá volver a intentar. | @user| administrador |
 | RQ-1.4 | Eliminación de Usuarios |Solo los administradores tienen la capacidad de eliminar a un mesero o a otro administrador. Esta acción es irreversible y eliminará toda la información asociada al usuario en el sistema, a excepción del primer usuario creado (administrador) ya que este, estará grabado en el sistema y no se puede borrar.  | @user | Administrador |
 | RQ-1.5 | Modificación de Usuarios  | Solo los administradores tienen la capacidad de eliminar a un mesero o a otro administrador. Esta acción es irreversible y eliminará toda la información asociada al usuario en el sistema, a excepción del primer usuario creado (administrador) ya que este, estará grabado en el sistema y no se puede borrar. | @user | Administrador |
 | RQ-1.6 | Gestión de Roles | El sistema permite dos tipos de roles: *Administrador: Tiene control total sobre la aplicación, pudiendo gestionar usuarios, el menú y el inventario * Mesero: Puede consultar el menú, registrar pedidos y gestionar las ventas, pero no tiene acceso a la configuración del sistema | @user | Administrador |
@@ -25,11 +25,11 @@
 ## 3. Gestión de Inventario
 | Código | Nombre Requerimiento | Descripción | Rol | Usuario Funcional |
 | - | - | - | - | - |
-| RQ-3.1 | | | | |
-|RQ-3.2 | | | | |
-| RQ-3.3 | | | | |
-| RQ-3.4 | | | | |
-| RQ-3.5 | | | | |
+| RQ-3.1 | Consulta del Inventario | Los meseros pueden consultar la disponibilidad de productos en el inventario. Si un producto tiene poco stock o está agotado, el sistema generará una notificación para el administrador. | @user | Mesero |
+|RQ-3.2 | Agregar Productos al Inventario | El administrador es el único que puede añadir productos al inventario, definiendo su cantidad inicial. | @user | Administrador |
+| RQ-3.3 | Eliminación de Productos del Inventario | El administrador puede eliminar productos que ya no sean necesarios en el inventario. | @user | Administrador |
+| RQ-3.4 | Alertas de Inventario Bajo | Cuando la cantidad de un producto sea baja, el sistema notificará a los administradores para que tomen medidas antes de que se agote. | @user | Sistema |
+| RQ-3.5 | Notificación de Alta Prioridad de Inventario | Cuando un producto del inventario se haya agotado, el sistema debe generar una alerta urgente y notificar en el menú si algún producto depende de ese ingrediente para su preparación.  | @user | Sistema |
 
 ## 4. Gestión de Facturación
 | Código | Nombre Requerimiento | Descripción | Rol | Usuario Funcional |
