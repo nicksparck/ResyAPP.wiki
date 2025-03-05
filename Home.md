@@ -6,7 +6,7 @@
 | Nicolás Cruz Capella  | ncruzc2@ucentral.edu.co |Desarrollador|
 | Vinni | vinni9@gmail.com | Asesor |
 
-# DESCRIPCIÓN DEL PRODUCTO
+## DESCRIPCIÓN DEL PRODUCTO
 
 Es una aplicación móvil diseñada para la gestión  de un restaurante de hamburguesas, permitiendo a los usuarios administrar el menú, controlar el inventario de insumos alimenticios y no alimenticios, y gestionar el sistema de facturación.
 
