@@ -8,5 +8,5 @@
 
 ## DESCRIPCIÓN DEL PRODUCTO
 
-Es una aplicación móvil diseñada para la gestión  de un restaurante de hamburguesas, permitiendo a los usuarios administrar el menú, controlar el inventario de insumos alimenticios y no alimenticios, y gestionar el sistema de facturación.
+ResyApp es una aplicación móvil diseñada para la gestión  de un restaurante de hamburguesas, permitiendo a los usuarios administrar tener control del inventario deproductos alimenticios y no alimenticios  del menú, controlar el inventario de insumos alimenticios y no alimenticios, y gestionar el sistema de facturación.
 
