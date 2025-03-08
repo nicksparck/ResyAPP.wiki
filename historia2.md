@@ -2,7 +2,7 @@
 
 | Identificador | Hu_002 |
 | - | - | 
-| Nombre | |
+| Nombre | Registro de Otros Usuarios |
 | Descripción| | 
 | Criterios de Aceptación | | 
 | Mockups | | 
