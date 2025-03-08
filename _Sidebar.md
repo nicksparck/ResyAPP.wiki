@@ -2,4 +2,4 @@
 ## Modelo Conceptual
 
 . [Requerimientos](requerimientos)
-. [Historias De Usuario](historias)
+. [Historias De Usuario](Historias de Usuario)
