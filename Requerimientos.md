@@ -16,7 +16,7 @@
 | Código | Descripción | Rol | Usuario Funcional |
 | - | - | - | - |
 | RQ-2.1 | Los meseros podrán visualizar el menú, donde se mostrarán todos los productos disponibles junto con sus descripciones, precios y disponibilidad. Si un producto no está disponible, el sistema lo indicará. | Juan Manuel Bolivar Mojica| Mesero |
-| RQ-2.2 |Los administradores pueden agregar nuevos productos al menú. Para ello, deben ingresar el nombre del producto, su descripción, el precio y los ingredientes necesarios.  |Juan Manuel Bolivar Mojica | Administrador |
+| RQ-2.2 |Los administradores pueden agregar nuevos productos al menú. Para ello, deben ingresar el nombre del producto, su descripción, el precio y los ingredientes necesarios. |Juan Manuel Bolivar Mojica | Administrador |
 | RQ-2.3 | El administrador puede eliminar productos del menú o modificar su información, como precio, descripción o ingredientes asociados. | Juan Manuel Bolivar Mojica | Administrador |
 | RQ-2.4 |La aplicación debe generar un reporte con la lista de productos del menú, incluyendo su disponibilidad y los ingredientes requeridos para cada uno.  | Juan Manuel Bolivar Mojica | Mesero |
 | RQ-2.5 | Si un combo no puede prepararse por falta de ingredientes en el inventario, el sistema debe notificar  al administrador qué ingrediente falta y preguntar si se desea continuar con la orden sin dicho ingrediente. | Juan Manuel Bolivar Mojica | Mesero |
