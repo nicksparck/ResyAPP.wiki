@@ -15,4 +15,4 @@
 |[HU011](historia11) | Gestión de Inventario | | | |
 |[HU012](historia12) | Alertas de Inventario Bajo | | | |
 |[HU013](historia13) | Reportes de Ventas | L | | |
-| [HU014](historia14)| Cierre de Sesión | | | |
+| [HU014](historia14)| Cierre de Sesión | S | | |
