@@ -2,7 +2,7 @@
 
 | Identificador | Hu_01 |
 | - | - | 
-| Nombre | |
+| Nombre | Registro del Primer Administrador |
 | Descripción| | 
 | Criterios de Aceptación | | 
 | Mockups | | 
