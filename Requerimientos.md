@@ -28,7 +28,7 @@
 | RQ-3.1 | Los meseros pueden consultar la disponibilidad de productos en el inventario. Si un producto tiene poco stock o está agotado, el sistema generará una notificación para el administrador. | Nicolas Cruz| Mesero |
 |RQ-3.2 | Agregar Productos al Inventario | El administrador es el único que puede añadir productos al inventario, definiendo su cantidad inicial. | Juan Manuel Bolivar Mojica | Administrador |
 | RQ-3.3 |  El administrador puede eliminar productos que ya no sean necesarios en el inventario. | Nicolas Cruz| Administrador |
-| RQ-3.4 || Cuando la cantidad de un producto sea baja, el sistema notificará a los administradores para que tomen medidas antes de que se agote. | @user | Sistema |
+| RQ-3.4 | Cuando la cantidad de un producto sea baja, el sistema notificará a los administradores para que tomen medidas antes de que se agote. | @user | Sistema |
 | RQ-3.5 | Cuando un producto del inventario se haya agotado, el sistema debe generar una alerta urgente y notificar en el menú si algún producto depende de ese ingrediente para su preparación.  | Nicolas Cruz| Sistema |
 
 ## 4. Gestión de Facturación
