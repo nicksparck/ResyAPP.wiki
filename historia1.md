@@ -1,6 +1,6 @@
 # HU001
 
-| Identificador | Hu_01 |
+| Identificador | Hu_001 |
 | - | - | 
 | Nombre | Registro del Primer Administrador |
 | Descripción| | 
