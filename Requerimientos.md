@@ -23,17 +23,17 @@
 | RQ-2.6 | Los meseros podrán visualizar los ingredientes de los combos y modificar los ingredientes, en caso de que el usuario desee agregar un nuevo ingrediente o eliminar algún ingrediente del combo | Nicolas Cruz| Mesero |
 
 ## 3. Gestión de Inventario
-| Código | Nombre Requerimiento | Descripción | Rol | Usuario Funcional |
-| - | - | - | - | - |
-| RQ-3.1 | Consulta del Inventario | Los meseros pueden consultar la disponibilidad de productos en el inventario. Si un producto tiene poco stock o está agotado, el sistema generará una notificación para el administrador. | Nicolas Cruz| Mesero |
+| Código | Descripción | Rol | Usuario Funcional |
+| - | - | - | - |
+| RQ-3.1 | Los meseros pueden consultar la disponibilidad de productos en el inventario. Si un producto tiene poco stock o está agotado, el sistema generará una notificación para el administrador. | Nicolas Cruz| Mesero |
 |RQ-3.2 | Agregar Productos al Inventario | El administrador es el único que puede añadir productos al inventario, definiendo su cantidad inicial. | Juan Manuel Bolivar Mojica | Administrador |
-| RQ-3.3 | Eliminación de Productos del Inventario | El administrador puede eliminar productos que ya no sean necesarios en el inventario. | Nicolas Cruz| Administrador |
-| RQ-3.4 | Alertas de Inventario Bajo | Cuando la cantidad de un producto sea baja, el sistema notificará a los administradores para que tomen medidas antes de que se agote. | @user | Sistema |
-| RQ-3.5 | Notificación de Alta Prioridad de Inventario | Cuando un producto del inventario se haya agotado, el sistema debe generar una alerta urgente y notificar en el menú si algún producto depende de ese ingrediente para su preparación.  | Nicolas Cruz| Sistema |
+| RQ-3.3 |  El administrador puede eliminar productos que ya no sean necesarios en el inventario. | Nicolas Cruz| Administrador |
+| RQ-3.4 || Cuando la cantidad de un producto sea baja, el sistema notificará a los administradores para que tomen medidas antes de que se agote. | @user | Sistema |
+| RQ-3.5 | Cuando un producto del inventario se haya agotado, el sistema debe generar una alerta urgente y notificar en el menú si algún producto depende de ese ingrediente para su preparación.  | Nicolas Cruz| Sistema |
 
 ## 4. Gestión de Facturación
-| Código | Nombre Requerimiento | Descripción | Rol | Usuario Funcional |
-| - | - | - | - | - |
-| RQ-4.1 | Sistema de facturación | La aplicación debe generar facturas al registrar ventas, detallando los productos vendidos, sus precios y los descuentos aplicados si lo ameritan. | Nicolas Cruz| Mesero |
-| RQ-4.2 | Actualización Automática del Inventario | Al procesar una orden, el sistema debe descontar automáticamente los ingredientes utilizados del inventario. | Nicolas Cruz| Sistema |
+| Código | Descripción | Rol | Usuario Funcional |
+| - | - | - | - |
+| RQ-4.1 | La aplicación debe generar facturas al registrar ventas, detallando los productos vendidos, sus precios y los descuentos aplicados si lo ameritan. | Nicolas Cruz| Mesero |
+| RQ-4.2 | Al procesar una orden, el sistema debe descontar automáticamente los ingredientes utilizados del inventario. | Nicolas Cruz| Sistema |
 
