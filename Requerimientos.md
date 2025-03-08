@@ -36,6 +36,6 @@
 ## 4. Gestión de Facturación
 | Código | Descripción | Rol | Usuario Funcional |
 | - | - | - | - |
-| RQ-4.1 |La aplicación debe generar una consulta para visualizar el registro de ventas totales de un dia (seleccionar la fecha de consulta), detallando los productos vendidos, sus precios, ingredientes agregados o eliminados   y cantidad de ingredientes gastados del inventario:Ejemplo Hamburguesa<br>Eliminación ( - )<br><ul> <li> - [x] Tomate</li> <li> - [x] Lechuga </li> </ul> Adiciones( + )<ul> <li> - [x] Tocineta </li> </ul><br>Precio Adiciones: $15.000 COL| Nicolas Cruz| Mesero |
+| RQ-4.1 |La aplicación debe generar una consulta para visualizar el registro de ventas totales de un dia (seleccionar la fecha de consulta), detallando los productos vendidos, sus precios, ingredientes agregados o eliminados   y cantidad de ingredientes gastados del inventario:Ejemplo Hamburguesa<br>Eliminación ( - )<br><ul> <li> - [x] Tomate</li> <li> - [x] Lechuga </li> </ul> Adiciones( + )<ul> <li> - [x] Tocineta </li> </ul>Precio Adiciones: $15.000 COL| Nicolas Cruz| Mesero |
 | RQ-4.2 | Al procesar una orden, el sistema debe descontar automáticamente los ingredientes utilizados del inventario. | Nicolas Cruz| Sistema |
 
