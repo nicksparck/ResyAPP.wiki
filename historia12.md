@@ -3,10 +3,10 @@
 | Identificador | Hu_012 |
 | - | - | 
 | Nombre | Alertas de Inventario Bajo |
-| Descripción| | 
-| Criterios de Aceptación | | 
+| Descripción| omo administrador, quiero recibir alertas cuando un producto del inventario esté por agotarse para tomar medidas antes de que se termine.  | 
+| Criterios de Aceptación | * El sistema debe generar una notificación cuando un producto tenga poco stock. <br>* El sistema debe indicar qué producto está por agotarse y su cantidad actual.<br>* El administrador debe poder revisar todas las alertas de inventario en una sección dedicada. | 
 | Mockups | | 
-| Autor | | 
+| Autor | Nicolas Cruz | 
 
 ## Revisión 
 | Criterio | Comentario | Realizado Por | Solucionado |
