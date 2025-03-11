@@ -3,10 +3,10 @@
 | Identificador | Hu_009 |
 | - | - | 
 | Nombre |Gestión del Menú |
-| Descripción| | 
-| Criterios de Aceptación | | 
+| Descripción| Como administrador, quiero poder agregar, modificar y eliminar productos del menú para mantenerlo actualizado. | 
+| Criterios de Aceptación | *  El sistema debe permitir agregar nuevos productos con nombre, descripción y precio.<br>* El sistema debe permitir modificar la información de productos existentes.<br>* Si un producto es eliminado, no debe aparecer en el menú disponible para los meseros. | 
 | Mockups | | 
-| Autor | | 
+| Autor | Nicolas Cruz | 
 
 ## Revisión 
 | Criterio | Comentario | Realizado Por | Solucionado |
