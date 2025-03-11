@@ -3,8 +3,8 @@
 | Identificador | Hu_004 |
 | - | - | 
 | Nombre | Eliminación de Usuarios |
-| Descripción| | 
-| Criterios de Aceptación | | 
+| Descripción| Como administrador, quiero poder eliminar usuarios del sistema para gestionar el personal del restaurante. | 
+| Criterios de Aceptación | * Solo los administradores pueden eliminar usuarios.<br>* No se puede eliminar el primer administrador registrado. <br>* Una vez eliminado un usuario, no podrá volver a acceder al sistema. | 
 | Mockups | | 
 | Autor | | 
 
