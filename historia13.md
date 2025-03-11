@@ -3,10 +3,10 @@
 | Identificador | Hu_013 |
 | - | - | 
 | Nombre | Reportes de Ventas |
-| Descripción| | 
-| Criterios de Aceptación | | 
+| Descripción| Como administrador, quiero poder generar reportes de ventas para analizar el rendimiento del negocio. | 
+| Criterios de Aceptación | * El sistema debe permitir generar reportes de ventas diarias, semanales y mensuales.<br>* Los reportes deben mostrar el total de ingresos y la cantidad de pedidos realizados.<br>* Debe existir la opción de exportar los reportes a un formato compatible con Excel o PDF.| 
 | Mockups | | 
-| Autor | | 
+| Autor | Juan Manuel Bolívar Mojica  | 
 
 ## Revisión 
 | Criterio | Comentario | Realizado Por | Solucionado |
