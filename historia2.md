@@ -6,7 +6,7 @@
 | Descripción|  Como administrador, quiero poder registrar a nuevos usuarios (meseros o administradores) con sus datos personales, para que puedan acceder al sistema y realizar sus funciones. | 
 | Criterios de Aceptación | *  El sistema debe permitir al administrador registrar nuevos usuarios con su nombre, cédula, usuario y contraseña.<br>*  El sistema debe validar que el usuario no exista previamente.<br> *  Si el usuario ya existe, debe mostrar un mensaje de error. <br>* El sistema debe guardar la contraseña de forma segura. | 
 | Mockups | | 
-| Autor | | 
+| Autor | Nicolas Cruz| 
 
 ## Revisión 
 | Criterio | Comentario | Realizado Por | Solucionado |
