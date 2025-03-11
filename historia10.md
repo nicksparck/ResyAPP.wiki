@@ -3,10 +3,10 @@
 | Identificador | Hu_010 |
 | - | - | 
 | Nombre | Consulta del Menú |
-| Descripción| | 
-| Criterios de Aceptación | | 
+| Descripción|  Como mesero, quiero poder visualizar el menú actualizado para ofrecer correctamente los productos a los clientes. | 
+| Criterios de Aceptación | * El sistema debe mostrar la lista de productos disponibles con su nombre, descripción y precio.<br>* Si el administrador modifica el menú, los cambios deben reflejarse automáticamente.<br>* El mesero no debe tener permisos para modificar el menú. | 
 | Mockups | | 
-| Autor | | 
+| Autor | Juan Manuel Bolívar Mojica | 
 
 ## Revisión 
 | Criterio | Comentario | Realizado Por | Solucionado |
