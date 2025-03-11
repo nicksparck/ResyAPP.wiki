@@ -6,7 +6,7 @@
 | Descripción| Como usuario, quiero registrarme como el primer administrador al iniciar la aplicación por primera vez para poder gestionar el sistema. | 
 | Criterios de Aceptación |* Al abrir la aplicación por primera vez, el sistema debe solicitar el registro de un administrador. <br> * El sistema debe requerir nombre, apellido, cédula, nombre de usuario y contraseña. <br>* primer administrador registrado no puede ser eliminado del sistema | 
 | Mockups | | 
-| Autor | | 
+| Autor | Nicolas Cruz| 
 
 ## Revisión 
 | Criterio | Comentario | Realizado Por | Solucionado |
