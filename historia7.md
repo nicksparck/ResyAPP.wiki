@@ -3,10 +3,10 @@
 | Identificador | Hu_007 |
 | - | - | 
 | Nombre | Registro de Pedidos |
-| Descripción| | 
-| Criterios de Aceptación | | 
+| Descripción| Como mesero, quiero poder registrar los pedidos de los clientes seleccionando los productos del menú, para que queden registrados en el sistema. | 
+| Criterios de Aceptación | * El sistema debe permitir seleccionar los productos y la cantidad.<br>* El sistema debe registrar el pedido.<br>* No se pueden modificar pedidos después de ser registrados.| 
 | Mockups | | 
-| Autor | | 
+| Autor | Nicolas Cruz| 
 
 ## Revisión 
 | Criterio | Comentario | Realizado Por | Solucionado |
