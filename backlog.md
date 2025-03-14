@@ -16,3 +16,29 @@
 |[HU012](historia12) | Alertas de Inventario Bajo |M | | |
 |[HU013](historia13) | Reportes de Ventas | L | | |
 | [HU014](historia14)| Cierre de Sesión | S | | |
+
+## Sprint Backlog (1)
+
+|Código | HU | PHU | Responsable |
+| - | - |- | - |
+|[HU001](historia1) | | | |
+## Información importante
+Vea el siguiente documento para aclarar algun
+
+## Tareas
+
+|  | Historia de Usuario Base |
+| - | - |
+| ID | |
+| Titulo | |
+| Descripción | |
+| Puntos de Historia de Usuario asignados a la historia | |
+| Sumatoria de Horas | |
+
+## Actividades
+| ID| Descripción | Estimación de Horas |
+| - | - | - |
+| | | | 
+| | | | 
+| | | | 
+
