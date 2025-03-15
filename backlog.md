@@ -27,12 +27,12 @@
 A continuación se detallan las actividades necesarias para completar la historia de usuario pivote.
 | ID| Descripción | Estimación de Horas |
 | - | - | - |
-| 1 | Desarrollo de Interfaces(UI) | | 
-| 2 | Exponer EndPoints correspondientes en el backend | | 
-| 3 |  Desarrollo de lógica de Registro de Pedidos | | 
-| 4 | Implementación con la base de datos | | 
-| 5 | Pruebas Unitarias | | 
-| | Total | | 
+| 1 | Desarrollo de Interfaces(UI) | 6| 
+| 2 | Exponer EndPoints correspondientes en el backend | 4| 
+| 3 |  Desarrollo de lógica de Registro de Pedidos | 7| 
+| 4 | Implementación con la base de datos | 5| 
+| 5 | Pruebas Unitarias | 6| 
+| | Total | 28 | 
 
 
 ## Tareas
@@ -46,3 +46,6 @@ A continuación se detallan las actividades necesarias para completar la histori
 | Sumatoria de Horas | |
 
 
+
+## Para más  información sobre la visualización del  de los mockups Ingrese al siguiente Link
+[Link Mockups]()
