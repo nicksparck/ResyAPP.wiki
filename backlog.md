@@ -21,9 +21,19 @@
 
 |Código | HU | PHU | Horas|
 | - | - |- | - |
-|[HU001](historia1) | | | |
-## Información importante
-Vea el siguiente documento para aclarar algun
+|[HU007](historia7) | Registro de Pedidos| L | 30 |
+
+## Actividades
+A continuación se detallan las actividades necesarias para completar la historia de usuario pivote.
+| ID| Descripción | Estimación de Horas |
+| - | - | - |
+| 1 | Desarrollo de Interfaces(UI) | | 
+| 2 | Exponer EndPoints correspondientes en el backend | | 
+| 3 |  Desarrollo de lógica de Registro de Pedidos | | 
+| 4 | Implementación con la base de datos | | 
+| 5 | Pruebas Unitarias | | 
+| | Total | | 
+
 
 ## Tareas
 
@@ -35,10 +45,4 @@ Vea el siguiente documento para aclarar algun
 | Puntos de Historia de Usuario asignados a la historia | |
 | Sumatoria de Horas | |
 
-## Actividades
-| ID| Descripción | Estimación de Horas |
-| - | - | - |
-| | | | 
-| | | | 
-| | | | 
 
