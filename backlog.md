@@ -45,7 +45,6 @@ A continuación se detallan las actividades necesarias para completar la histori
 | Puntos de Historia de Usuario asignados a la historia | |
 | Sumatoria de Horas | |
 
-
-
-## Para más  información sobre la visualización del  de los mockups Ingrese al siguiente Link
+## Visualización Mockups
+Para más  información sobre la visualización del  de los mockups Ingrese al siguiente Link
 [Link Mockups](https://marvelapp.com/prototype/1bj4b9ce)
