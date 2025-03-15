@@ -18,7 +18,7 @@
 | [HU014](historia14)| Cierre de Sesión | S | | |
 
 
-## Historia de usuario Pivote
+## Validación de la Historia de usuario Pivote
 |Código | HU | PHU | Horas|
 | - | - |- | - |
 |[HU007](historia7) | Registro de Pedidos| L | 28 |
