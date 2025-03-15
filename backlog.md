@@ -48,4 +48,4 @@ A continuación se detallan las actividades necesarias para completar la histori
 
 
 ## Para más  información sobre la visualización del  de los mockups Ingrese al siguiente Link
-[Link Mockups]()
+[Link Mockups](https://marvelapp.com/prototype/1bj4b9ce)
