@@ -19,7 +19,7 @@
 
 ## Sprint Backlog (1)
 
-|Código | HU | PHU | Responsable |
+|Código | HU | PHU | Horas|
 | - | - |- | - |
 |[HU001](historia1) | | | |
 ## Información importante
