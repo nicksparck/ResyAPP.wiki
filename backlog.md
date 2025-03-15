@@ -2,9 +2,9 @@
 
 | Codigo | Hu| PHU | Spring 1 | Spring 2|
 | - | - | - | - | - |
-| [HU001](historia1)| Registro del Primer Administrador |L | | |
-| [HU002](historia2)| Registro de Otros Usuarios |M | | |
-|[HU003](historia3) | Inicio de Sesión | S | | |
+| [HU001](historia1)| Registro del Primer Administrador |L | x | |
+| [HU002](historia2)| Registro de Otros Usuarios |M | x | |
+|[HU003](historia3) | Inicio de Sesión | S | x | |
 | [HU004](historia4)| Eliminación de Usuarios | S | | |
 |[HU005](historia5) | Modificación de Usuarios |S | | |
 |[HU006](historia6) | Gestión de Roles | M | | |
