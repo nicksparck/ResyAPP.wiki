@@ -17,8 +17,8 @@
 |[HU013](historia13) | Reportes de Ventas | L | | |
 | [HU014](historia14)| Cierre de Sesión | S | | |
 
-## Sprint Backlog (1)
 
+## Historia de usuario Pivote
 |Código | HU | PHU | Horas|
 | - | - |- | - |
 |[HU007](historia7) | Registro de Pedidos| L | 30 |
@@ -36,6 +36,7 @@ A continuación se detallan las actividades necesarias para completar la histori
 
 
 ## Tareas
+## Sprint Backlog (1)
 
 |  | Historia de Usuario Base |
 | - | - |
