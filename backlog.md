@@ -8,7 +8,7 @@
 | [HU004](historia4)| Eliminación de Usuarios | S | | |
 |[HU005](historia5) | Modificación de Usuarios |S | | |
 |[HU006](historia6) | Gestión de Roles | M | | |
-|[HU007](historia7) | Registro de Pedidos |L | | |
+|[HU007](historia7) | **Registro de Pedidos** |L | | |
 | [HU008](historia8)| Sistema de Facturación | L | | |
 |[HU009](historia9) | Gestión del Menú |M | | |
 |[HU010](historia10) | Consulta del Menú | XL | | |
