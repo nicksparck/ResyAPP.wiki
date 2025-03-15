@@ -49,9 +49,9 @@ A continuación se detallan las actividades necesarias para completar la histori
 ## BACKLOG MVP
 | ID | Titulo | Complejidad | Horas | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |
 | - | - | - | - | - | - | - | - |
-| [HU001](historia1)| Registro del Primer Administrador |L | 28 | | | | |
-| [HU002](historia2)| Registro de Otros Usuarios |M | 15 | | | | |
-|[HU003](historia3) | Inicio de Sesión | S | 8 | | | | |
+| [HU001](historia1)| Registro del Primer Administrador |L | 28 | x | | | |
+| [HU002](historia2)| Registro de Otros Usuarios |M | 15 | x | | | |
+|[HU003](historia3) | Inicio de Sesión | S | 8 | x | | | |
 | [HU004](historia4)| Eliminación de Usuarios | S | 8 | | | | |
 |[HU005](historia5) | Modificación de Usuarios |S | 8 | | | | |
 |[HU006](historia6) | Gestión de Roles | M | 15 | | | | |
