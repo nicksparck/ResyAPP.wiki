@@ -46,6 +46,24 @@ A continuación se detallan las actividades necesarias para completar la histori
 | Puntos de Historia de Usuario asignados a la historia | |
 | Sumatoria de Horas | |
 
+## BACKLOG MVP
+| ID | Titulo | Complejidad | Horas | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |
+| - | - | - | - | - | - | - | - |
+| [HU001](historia1)| Registro del Primer Administrador |L | | | | | |
+| [HU002](historia2)| Registro de Otros Usuarios |M | | | | | |
+|[HU003](historia3) | Inicio de Sesión | S | | | | | |
+| [HU004](historia4)| Eliminación de Usuarios | S | | | | | |
+|[HU005](historia5) | Modificación de Usuarios |S | | | | | |
+|[HU006](historia6) | Gestión de Roles | M | | | | | |
+|[HU007](historia7) | Registro de Pedidos |L | | | | | |
+| [HU008](historia8)| Sistema de Facturación | L | | | | | |
+|[HU009](historia9) | Gestión del Menú |M | | | | | |
+|[HU010](historia10) | Consulta del Menú | XL | | | | | |
+|[HU011](historia11) | Gestión de Inventario |XL | | | | | |
+|[HU012](historia12) | Alertas de Inventario Bajo |M | | | | | |
+|[HU013](historia13) | Reportes de Ventas | L | | | | | |
+| [HU014](historia14)| Cierre de Sesión | S | | | | | |
+ 
 ## Visualización Mockups
 Para más  información sobre la visualización del  de los mockups Ingrese al siguiente Link
 [Link Mockups](https://marvelapp.com/prototype/1bj4b9ce)
