@@ -21,7 +21,7 @@
 ## Historia de usuario Pivote
 |Código | HU | PHU | Horas|
 | - | - |- | - |
-|[HU007](historia7) | Registro de Pedidos| L | 30 |
+|[HU007](historia7) | Registro de Pedidos| L | 28 |
 
 ## Actividades
 A continuación se detallan las actividades necesarias para completar la historia de usuario pivote.
@@ -49,11 +49,11 @@ A continuación se detallan las actividades necesarias para completar la histori
 ## BACKLOG MVP
 | ID | Titulo | Complejidad | Horas | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |
 | - | - | - | - | - | - | - | - |
-| [HU001](historia1)| Registro del Primer Administrador |L | | | | | |
+| [HU001](historia1)| Registro del Primer Administrador |L | 28 | | | | |
 | [HU002](historia2)| Registro de Otros Usuarios |M | | | | | |
-|[HU003](historia3) | Inicio de Sesión | S | | | | | |
-| [HU004](historia4)| Eliminación de Usuarios | S | | | | | |
-|[HU005](historia5) | Modificación de Usuarios |S | | | | | |
+|[HU003](historia3) | Inicio de Sesión | S | 8 | | | | |
+| [HU004](historia4)| Eliminación de Usuarios | S | 8 | | | | |
+|[HU005](historia5) | Modificación de Usuarios |S | 8 | | | | |
 |[HU006](historia6) | Gestión de Roles | M | | | | | |
 |[HU007](historia7) | Registro de Pedidos |L | | | | | |
 | [HU008](historia8)| Sistema de Facturación | L | | | | | |
@@ -62,7 +62,7 @@ A continuación se detallan las actividades necesarias para completar la histori
 |[HU011](historia11) | Gestión de Inventario |XL | | | | | |
 |[HU012](historia12) | Alertas de Inventario Bajo |M | | | | | |
 |[HU013](historia13) | Reportes de Ventas | L | | | | | |
-| [HU014](historia14)| Cierre de Sesión | S | | | | | |
+| [HU014](historia14)| Cierre de Sesión | S | 8 | | | | |
  
 ## Visualización Mockups
 Para más  información sobre la visualización del  de los mockups Ingrese al siguiente Link
