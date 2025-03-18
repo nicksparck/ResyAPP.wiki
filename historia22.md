@@ -6,7 +6,7 @@
 | Descripción| Como administrador, quiero agregar productos al inventario, especificando la cantidad, el nombre y si el producto es alimenticio o no, para gestionar el stock de la aplicación | 
 | Criterios de Aceptación | | 
 | Mockups || 
-| Autor | | 
+| Autor | Nicolas Cruz | 
 
 ## Revisión 
 | Criterio | Comentario | Realizado Por | Solucionado |
