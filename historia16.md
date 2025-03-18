@@ -6,6 +6,7 @@
 | Descripcion | Como administrador, quiero poder eliminar o modificar productos del menú, incluyendo sus precios, descripciones o ingredientes, para gestionar la oferta de productos de manera eficiente. |
 | Criterios | |
 | Mockups| |
+| Autor | Juan Manuel Bolivar Mojica |
 
 ## Revisión 
 
