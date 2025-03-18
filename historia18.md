@@ -6,7 +6,7 @@
 | Descripción| Como administrador, quiero recibir una notificación si algún combo no puede prepararse debido a la falta de ingredientes, para tomar una decisión sobre si continuar con la orden o no. | 
 | Criterios de Aceptación | | 
 | Mockups || 
-| Autor | | 
+| Autor |Juan Manuel Bolivar Mojica | 
 
 ## Revisión 
 | Criterio | Comentario | Realizado Por | Solucionado |
