@@ -17,3 +17,4 @@
 |[HU-011](historia11) |Nicolas Cruz | | | |
 |[HU-012](historia12) |Nicolas Cruz | | | |
 |[HU-013](historia13) |Juan Manuel Bolívar Mojica | | | |
+| || | | |
