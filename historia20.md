@@ -6,7 +6,7 @@
 | Descripción| Como mesero, quiero poder seleccionar ingredientes adicionales para un producto, si el cliente lo solicita, para ajustar el pedido según sus preferencias. | 
 | Criterios de Aceptación | | 
 | Mockups || 
-| Autor | | 
+| Autor | Juan Manuel Bolivar Mojica| 
 
 ## Revisión 
 | Criterio | Comentario | Realizado Por | Solucionado |
