@@ -6,25 +6,25 @@
 | [HU002](historia2)| Registro de Otros Usuarios |M | x | | | | | |
 |[HU003](historia3) | Inicio de Sesión | S | x | | | | | |
 | [HU004](historia4)| Eliminación de Usuarios | S | |x | | | | | |
-|[HU005](historia5) | Modificación de Usuarios |S | |X | | | | | |
+|[HU005](historia5) | Modificación de Usuarios |S | |x | | | | | |
 |[HU006](historia6) | Gestión de Roles | M | |x | | | | | |
 |[HU007](historia7) | **Registro de Pedidos** |L | | | | | | | |
 | [HU008](historia8)| Sistema de Facturación | L | | | | | | | |
-|[HU009](historia9) | Gestión del Menú |M | | | | | | | |
-|[HU010](historia10) | Consulta del Menú | XL | | | | | | | |
-|[HU011](historia11) | Gestión de Inventario |XL | | | | | | | |
+|[HU009](historia9) | Gestión del Menú |M | | |x | | | | |
+|[HU010](historia10) | Consulta del Menú | XL | | |x | | | | |
+|[HU011](historia11) | Gestión de Inventario |XL | | | |x | | | |
 |[HU012](historia12) | Alertas de Inventario Bajo |M | | | | | | | |
 |[HU013](historia13) | Reportes de Ventas | L | | | | | | | |
-| [HU014](historia14)| Cierre de Sesión | S | | | | | | | |
+| [HU014](historia14)| Cierre de Sesión | S | |x | | | | | |
 |[HU-015](historia15) | Validación de Usuario Existente| S    |x | | | | | | |
-| [HU-016](historia16)| Eliminación y Modificación de Productos del Menú | L | | | | | | |
+| [HU-016](historia16)| Eliminación y Modificación de Productos del Menú | L | | |x | | | |
 | [HU-017](historia17)| Generación de Reporte del Menú | M | | | | | | |
 | [HU-018](historia18)|  Notificación de Disponibilidad de Combos | S | | | | | | |
-| [HU-019](historia19)|  Eliminación de Ingredientes | M | | | | | | |
+| [HU-019](historia19)|  Eliminación de Ingredientes | M | | | |x | | |
 | [HU-020](historia20)| Agregación de Ingredientes | M | | | | | | |
 | [HU-021](historia21)| Total a Pagar | S | | | | | | |
-| [HU-022](historia22)| Agregar Productos al Inventario | M | | | | | | |
-| [HU-023](historia23)|  Eliminación de Productos del Inventario | M | | | | | | |
+| [HU-022](historia22)| Agregar Productos al Inventario | M | | | |x | | |
+| [HU-023](historia23)|  Eliminación de Productos del Inventario | M | | | |x | | |
 | [HU-024](historia24)| Alertas de Inventario Bajo | L | | | | | | |
 | [HU-025](historia25)| Notificación de Alta Prioridad de Inventario | L | | | | | | |
 | [HU-026](historia26)| Actualización Automática del Inventario | XL | | | | | | |
