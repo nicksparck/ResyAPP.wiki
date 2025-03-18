@@ -6,7 +6,7 @@
 | Descripción| Como administrador, quiero recibir una alerta urgente si un producto del inventario se ha agotado, para que pueda tomar decisiones sobre los pedidos que dependen de ese ingrediente. | 
 | Criterios de Aceptación | | 
 | Mockups || 
-| Autor | | 
+| Autor | Nicolas Cruz | 
 
 ## Revisión 
 | Criterio | Comentario | Realizado Por | Solucionado |
