@@ -1,6 +1,6 @@
 # HU017
 
-| Identificador | Hu_0 |
+| Identificador | Hu_017 |
 | - | - | 
 | Nombre | Generación de Reporte del Menú |
 | Descripción| Como administrador, quiero generar un reporte con la lista de productos del menú, incluyendo su disponibilidad e ingredientes, para tener un control claro de lo que se ofrece. | 
