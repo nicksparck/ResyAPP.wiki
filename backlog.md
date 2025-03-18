@@ -63,7 +63,19 @@ A continuación se detallan las actividades necesarias para completar la histori
 |[HU012](historia12) | Alertas de Inventario Bajo |M | 15 | | | | |
 |[HU013](historia13) | Reportes de Ventas | L | 28 | | | | |
 | [HU014](historia14)| Cierre de Sesión | S | 8 | | | | |
- 
+|[HU-015](historia15) | Validación de Usuario Existente|    |
+| [HU-016](historia16)| Eliminación y Modificación de Productos del Menú |  | |
+| [HU-017](historia17)| Generación de Reporte del Menú |  | |
+| [HU-018](historia18)|  Notificación de Disponibilidad de Combos |  | |
+| [HU-019](historia19)|  Eliminación de Ingredientes | | |
+| [HU-020](historia20)| Agregación de Ingredientes |  | |
+| [HU-021](historia21)| Total a Pagar |  | |
+| [HU-022](historia22)| Agregar Productos al Inventario |  | |
+| [HU-023](historia23)|  Eliminación de Productos del Inventario |  | |
+| [HU-024](historia24)| Alertas de Inventario Bajo |  | |
+| [HU-025](historia25)| Notificación de Alta Prioridad de Inventario |  | |
+| [HU-026](historia26)| Actualización Automática del Inventario |  | |
+
 ## Visualización Mockups
 Para más  información sobre la visualización del  de los mockups Ingrese al siguiente Link
 [Link Mockups](https://marvelapp.com/prototype/1bj4b9ce)
