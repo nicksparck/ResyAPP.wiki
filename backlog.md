@@ -1,6 +1,6 @@
 # Product BackLog
 
-| Codigo | Hu| PHU | Spring 1 | Spring 2| Spring 3| Spring 4| Spring 5 | Spring 2|
+| Codigo | Hu| PHU | Spring 1 | Spring 2| Spring 3| Spring 4| Spring 5 | Spring 6|
 | - | - | - | - | - | - | - | - | - |
 | [HU001](historia1)| Registro del Primer Administrador |L | x | | | | | |
 | [HU002](historia2)| Registro de Otros Usuarios |M | x | | | | | |
