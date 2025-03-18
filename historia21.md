@@ -6,7 +6,7 @@
 | Descripción| Como mesero, quiero que el sistema calcule el total a pagar con las adiciones o eliminaciones de ingredientes, para proporcionar al cliente un resumen claro de lo que debe pagar. | 
 | Criterios de Aceptación | | 
 | Mockups || 
-| Autor | | 
+| Autor | Nicolas Cruz | 
 
 ## Revisión 
 | Criterio | Comentario | Realizado Por | Solucionado |
