@@ -5,7 +5,7 @@
 | Nombre | Registro del Primer Administrador |
 | Descripción| Como usuario, quiero registrarme como el primer administrador al iniciar la aplicación por primera vez para poder gestionar el sistema. | 
 | Criterios de Aceptación |* Al abrir la aplicación por primera vez, el sistema debe solicitar el registro de un administrador. <br> * El sistema debe requerir nombre, apellido, cédula, nombre de usuario y contraseña. <br>* primer administrador registrado no puede ser eliminado del sistema | 
-| Mockups |https://marvelapp.com/prototype/1bj4b9ce| 
+| Mockups |![image](https://github.com/user-attachments/assets/acd4927d-6b2f-45af-9fb8-3adee6984763)| 
 | Autor | Nicolas Cruz| 
 
 ## Revisión 
