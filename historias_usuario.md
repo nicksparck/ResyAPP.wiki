@@ -14,4 +14,15 @@
 | [HU-012](historia12)   | Alertas de Inventario Bajo  | Como administrador, quiero recibir alertas cuando un producto del inventario esté por agotarse para tomar medidas antes de que se termine. | Nicolas Cruz |
 | [HU-013](historia13)   | Reportes de Ventas | Como administrador, quiero poder generar reportes de ventas para analizar el rendimiento del negocio. | Juan Manuel Bolívar Mojica |
 | [HU-014](historia14)   | Cierre de Sesión | Como usuario, quiero poder cerrar sesión para salir del sistema de forma segura.| Juan Manuel Bolívar Mojica |
-|[HU-014](historia15) | | |
+|[HU-015](historia15) | Como administrador, quiero que el sistema valide si un usuario (mesero o administrador) ya está registrado antes de crear uno nuevo, para evitar duplicados y mantener la integridad de los datos. | |
+| [HU-017](historia17) | Como administrador, quiero poder eliminar o modificar productos del menú, incluyendo sus precios, descripciones o ingredientes, para gestionar la oferta de productos de manera eficiente. | |
+| [HU-018](historia18) | Como administrador, quiero generar un reporte con la lista de productos del menú, incluyendo su disponibilidad e ingredientes, para tener un control claro de lo que se ofrece. | |
+| [HU-019](historia19) | Como administrador, quiero recibir una notificación si algún combo no puede prepararse debido a la falta de ingredientes, para tomar una decisión sobre si continuar con la orden o no. | |
+| [HU-020](historia20) | Como mesero, quiero poder desmarcar ingredientes de un combo si el cliente no los desea, para ajustar el pedido de acuerdo a las preferencias del cliente. | |
+| [HU-021](historia21) | Como mesero, quiero poder seleccionar ingredientes adicionales para un producto, si el cliente lo solicita, para ajustar el pedido según sus preferencias. | |
+| [HU-022](historia22) | Como mesero, quiero que el sistema calcule el total a pagar con las adiciones o eliminaciones de ingredientes, para proporcionar al cliente un resumen claro de lo que debe pagar. | |
+| [HU-023](historia23) | Como administrador, quiero agregar productos al inventario, especificando la cantidad, el nombre y si el producto es alimenticio o no, para gestionar el stock de la aplicación | |
+| [HU-024](historia24) |Como administrador, quiero eliminar productos del inventario que ya no sean necesarios, para mantener actualizado el stock.  | |
+| [HU-025](historia25) | Como administrador, quiero recibir una notificación cuando la cantidad de un producto sea baja, para tomar las acciones necesarias antes de que se agote. | |
+| [HU-026](historia26) | Como administrador, quiero recibir una alerta urgente si un producto del inventario se ha agotado, para que pueda tomar decisiones sobre los pedidos que dependen de ese ingrediente. | |
+| [HU-027](historia27) | Como administrador, quiero que el sistema actualice automáticamente el inventario al procesar una venta, descontando la cantidad de ingredientes utilizados, para mantener el inventario actualizado en tiempo real. | |
