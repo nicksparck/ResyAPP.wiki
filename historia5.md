@@ -5,7 +5,7 @@
 | Nombre | Modificación de Usuarios |
 | Descripción| Como administrador, quiero poder modificar la información de los usuarios registrados para mantener sus datos actualizados. | 
 | Criterios de Aceptación | El sistema debe permitir modificar el nombre, apellidos y nombre de usuario de un usuario existente.<br>* No se puede modificar la cédula de un usuario ya registrado.<br>* Solo los administradores pueden realizar modificaciones. | 
-| Mockups | | 
+| Mockups | ![image](https://github.com/user-attachments/assets/cb7f6be3-86ce-471e-a035-2886a97c98af)| 
 | Autor | Nicolas Cruz  | 
 
 ## Revisión 
