@@ -6,7 +6,7 @@
 | Descripción| Como administrador, quiero recibir una notificación cuando la cantidad de un producto sea baja, para tomar las acciones necesarias antes de que se agote | 
 | Criterios de Aceptación | | 
 | Mockups || 
-| Autor | | 
+| Autor | Nicolas Cruz | 
 
 ## Revisión 
 | Criterio | Comentario | Realizado Por | Solucionado |
