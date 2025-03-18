@@ -6,7 +6,7 @@
 | Descripción| Como administrador, quiero generar un reporte con la lista de productos del menú, incluyendo su disponibilidad e ingredientes, para tener un control claro de lo que se ofrece. | 
 | Criterios de Aceptación | | 
 | Mockups || 
-| Autor | | 
+| Autor | Juan Manuel Bolivar Mojica| 
 
 ## Revisión 
 | Criterio | Comentario | Realizado Por | Solucionado |
