@@ -14,4 +14,4 @@
 | [HU-012](historia12)   | Alertas de Inventario Bajo  | Como administrador, quiero recibir alertas cuando un producto del inventario esté por agotarse para tomar medidas antes de que se termine. | Nicolas Cruz |
 | [HU-013](historia13)   | Reportes de Ventas | Como administrador, quiero poder generar reportes de ventas para analizar el rendimiento del negocio. | Juan Manuel Bolívar Mojica |
 | [HU-014](historia14)   | Cierre de Sesión | Como usuario, quiero poder cerrar sesión para salir del sistema de forma segura.| Juan Manuel Bolívar Mojica |
-
+|[HU-014](historia15) | | |
