@@ -8,4 +8,4 @@
 
 --------------------
 * [backlog](backlog)
-* [Spring BackLog](sprinbacklog)
+* [Dialy Sprints](daily)
