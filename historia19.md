@@ -6,7 +6,7 @@
 | Descripción| Como mesero, quiero poder desmarcar ingredientes de un combo si el cliente no los desea, para ajustar el pedido de acuerdo a las preferencias del cliente. | 
 | Criterios de Aceptación | | 
 | Mockups || 
-| Autor | | 
+| Autor | Juan Manuel Bolivar Mojica| 
 
 ## Revisión 
 | Criterio | Comentario | Realizado Por | Solucionado |
