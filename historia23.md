@@ -6,7 +6,7 @@
 | Descripción| Como administrador, quiero eliminar productos del inventario que ya no sean necesarios, para mantener actualizado el stock. | 
 | Criterios de Aceptación | | 
 | Mockups || 
-| Autor | | 
+| Autor | Nicolas Cruz | 
 
 ## Revisión 
 | Criterio | Comentario | Realizado Por | Solucionado |
