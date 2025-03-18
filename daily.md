@@ -2,7 +2,7 @@
 
 # dialy Sprints
 
-| HU | Desarrollador | Que Hice | Que Hago | Que voy a Hacer |
+| HU | Desarrollador | ¿Qué Hice | ¿Qué Hago? | ¿Qué voy a Hacer? |
 | - | - | - | - | - |
 | | | | | |
 | | | | | |
