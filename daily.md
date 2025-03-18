@@ -17,4 +17,16 @@
 |[HU-011](historia11) |Nicolas Cruz | | | |
 |[HU-012](historia12) |Nicolas Cruz | | | |
 |[HU-013](historia13) |Juan Manuel Bolívar Mojica | | | |
-| || | | |
+|[HU-014](historia14) |Juan Manuel Bolívar Mojica | | | |
+|[HU-015](historia15) |Juan Manuel Bolívar Mojica | | | |
+|[HU-016](historia16) |Juan Manuel Bolívar Mojica | | | |
+|[HU-017](historia17) |Juan Manuel Bolívar Mojica | | | |
+|[HU-018](historia18) |Juan Manuel Bolívar Mojica | | | |
+|[HU-019](historia19) |Juan Manuel Bolívar Mojica | | | |
+|[HU-020](historia20) |Juan Manuel Bolívar Mojica | | | |
+|[HU-021](historia21) |Nicolas Cruz | | | |
+|[HU-022](historia22) |Nicolas Cruz | | | |
+|[HU-023](historia23) |Nicolas Cruz | | | |
+|[HU-024](historia24) |Nicolas Cruz | | | |
+|[HU-025](historia25) |Nicolas Cruz | | | |
+|[HU-026](historia26) |Nicolas Cruz | | | |
