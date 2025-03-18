@@ -6,7 +6,7 @@
 | Descripción| Como administrador, quiero que el sistema actualice automáticamente el inventario al procesar una venta, descontando la cantidad de ingredientes utilizados, para mantener el inventario actualizado en tiempo real. | 
 | Criterios de Aceptación | | 
 | Mockups || 
-| Autor | | 
+| Autor | Nicolas Cruz | 
 
 ## Revisión 
 | Criterio | Comentario | Realizado Por | Solucionado |
