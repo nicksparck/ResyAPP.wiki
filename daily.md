@@ -15,7 +15,7 @@
 
 ---
 
-## Daily 2. Fecha: 20-03-2025 1:00 pm
+## Daily 2. Fecha: 21-03-2025 6:00 pm
 
 **Asistentes:**  
 - [ ] _Juan Manuel Bolívar Mojica_ - Scrum Master  
