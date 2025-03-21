@@ -1,32 +1,40 @@
+# Daily Standups
+
+## Daily 1. Fecha: 20-03-2025 10:00 am
+
+**Asistentes:**  
+- [ ] _Juan Manuel Bolívar Mojica_ - Scrum Master  
+- ✅ _Nicolás Cruz_ - Product Owner  
 
 
-# dialy Sprints
+| HU     | Desarrollador             | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
+|--------|--------------------------|------------|------------|--------------------|
+| [HU-01](#hu001) | Nicolás Cruz  | - | - | - |
+| [HU-02](#hu002) | Nicolás Cruz  | - | - | - |
+| [HU-03](#hu003) | Juan Manuel Bolívar Mojica | - | - | - |
 
-| HU | Desarrollador | ¿Qué Hice? | ¿Qué Hago? | ¿Qué voy a Hacer? |
-| - | - | - | - | - |
-|[HU-001](historia1) |Nicolas Cruz | | | |
-|[HU-002](historia2)|Nicolas Cruz | | | |
-|[HU-003](historia3) |Juan Manuel Bolívar Mojica | | | |
-|[HU-004](historia4) |Juan Manuel Bolívar Mojica | | | |
-|[HU-005](historia5) |Nicolas Cruz | | | |
-|[HU-006](historia6) |Juan Manuel Bolívar Mojica | | | |
-|[HU-007](historia7) |Nicolas Cruz | | | |
-|[HU-008](historia8) |Juan Manuel Bolívar Mojica | | | |
-|[HU-009](historia9) |Nicolas Cruz | | | |
-|[HU-010](historia10) |Juan Manuel Bolívar Mojica | | | |
-|[HU-011](historia11) |Nicolas Cruz | | | |
-|[HU-012](historia12) |Nicolas Cruz | | | |
-|[HU-013](historia13) |Juan Manuel Bolívar Mojica | | | |
-|[HU-014](historia14) |Juan Manuel Bolívar Mojica | | | |
-|[HU-015](historia15) |Juan Manuel Bolívar Mojica | | | |
-|[HU-016](historia16) |Juan Manuel Bolívar Mojica | | | |
-|[HU-017](historia17) |Juan Manuel Bolívar Mojica | | | |
-|[HU-018](historia18) |Juan Manuel Bolívar Mojica | | | |
-|[HU-019](historia19) |Juan Manuel Bolívar Mojica | | | |
-|[HU-020](historia20) |Juan Manuel Bolívar Mojica | | | |
-|[HU-021](historia21) |Nicolas Cruz | | | |
-|[HU-022](historia22) |Nicolas Cruz | | | |
-|[HU-023](historia23) |Nicolas Cruz | | | |
-|[HU-024](historia24) |Nicolas Cruz | | | |
-|[HU-025](historia25) |Nicolas Cruz | | | |
-|[HU-026](historia26) |Nicolas Cruz | | | |
+---
+
+## Daily 2. Fecha: 20-03-2025 1:00 pm
+
+**Asistentes:**  
+- [ ] _Juan Manuel Bolívar Mojica_ - Scrum Master  
+- ✅ _Nicolás Cruz_ - Product Owner  
+ 
+
+| HU     | Desarrollador             | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
+|--------|--------------------------|------------|------------|--------------------|
+| [HU-15](#hu015) | Juan Manuel Bolívar Mojica | - | - | - |
+
+---
+
+# Sprint 1 - Historias de Usuario
+
+| Código  | HU                                   | PHU | Sprint 1 |
+|---------|--------------------------------------|-----|----------|
+| <a name="hu001"></a>HU001 | Registro del Primer Administrador | L   | ✅ |
+| <a name="hu002"></a>HU002 | Registro de Otros Usuarios       | M   | ✅ |
+| <a name="hu003"></a>HU003 | Inicio de Sesión                 | S   | ✅ |
+| <a name="hu015"></a>HU-015 | Validación de Usuario Existente  | S   | ✅ |
+
+
