@@ -1,6 +1,6 @@
 # Daily Standups
 
-## Daily 1. Fecha: 20-03-2025 10:00 am
+## Daily 1. Fecha: 21-03-2025 3:30 pm
 
 **Asistentes:**  
 - [ ] _Juan Manuel Bolívar Mojica_ - Scrum Master  
