@@ -11,7 +11,7 @@
 |--------|--------------------------|------------|------------|--------------------|
 | [HU-001](historia1)  | Nicolás Cruz  | - | - | - |
 | [HU-002](historia2)  | Nicolás Cruz  | - | - | - |
-| [HU-003](historia3)  | Juan Manuel Bolívar Mojica | - | - | - |
+
 
 ---
 
@@ -24,6 +24,7 @@
 
 | HU     | Desarrollador             | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 |--------|--------------------------|------------|------------|--------------------|
+| [HU-003](historia3)  | Juan Manuel Bolívar Mojica | - | - | - |
 | [HU-0015](historia15)  | Juan Manuel Bolívar Mojica | - | - | - |
 
 ---
