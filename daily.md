@@ -9,8 +9,8 @@
 
 | HU     | Desarrollador             | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 |--------|--------------------------|------------|------------|--------------------|
-| [HU-001](historia1)  | Nicolás Cruz  | - | - | - |
-| [HU-002](historia2)  | Nicolás Cruz  | - | - | - |
+| [HU-001](historia1)  | Nicolás Cruz  | Se inicio la base de datos pero aun esta creado en memoria  | Modificaciones en el código para la creación de nuevos registros  | Pasar la base de datos a una con persistencia, se usara postgres |
+| [HU-002](historia2)  | Nicolás Cruz  |  | - | - |
 
 
 ---
