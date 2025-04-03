@@ -24,6 +24,7 @@
 
 | HU     | Desarrollador             | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 |--------|--------------------------|------------|------------|--------------------|
+| [HU-027](historia27)  | Juan Manuel Bolívar Mojica | - | - | - |
 | [HU-003](historia3)  | Juan Manuel Bolívar Mojica | - | - | - |
 | [HU-0015](historia15)  | Juan Manuel Bolívar Mojica | - | - | - |
 
