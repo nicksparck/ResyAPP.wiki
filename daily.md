@@ -24,7 +24,7 @@
 
 | HU     | Desarrollador             | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 |--------|--------------------------|------------|------------|--------------------|
-| [HU-027](historia27)  | Juan Manuel Bolívar Mojica | - | - | - |
+| [HU-027](historia27)  | Juan Manuel Bolívar Mojica | Implementacion de dependencia thyleaf para usar html en el fronted, implementacion tabla de los usuario mostrando id, nombre, apellido,cedula,  nombre usuario y rol | se agregaron modificaciones en el Entity usuario anadiendo nombre a las colomnas y una nueva colomna llamada rol | Se crear un nuevo controlador para poder usar las dependencia de thyleaf y mostrar la lista de usuario existente en la Postgress |
 | [HU-003](historia3)  | Juan Manuel Bolívar Mojica | - | - | - |
 | [HU-0015](historia15)  | Juan Manuel Bolívar Mojica | - | - | - |
 
