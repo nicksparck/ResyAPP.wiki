@@ -28,7 +28,7 @@
 | [HU-024](historia24)| Alertas de Inventario Bajo | L | | | | | | |
 | [HU-025](historia25)| Notificación de Alta Prioridad de Inventario | L | | | | | | |
 | [HU-026](historia26)| Actualización Automática del Inventario | XL | | | | | | |
-
+| [HU-027](historia27)| Listar Usuarios| S | | | | | | |
 ## Validación de la Historia de usuario Pivote
 |Código | HU | PHU | Horas|
 | - | - |- | - |
@@ -86,7 +86,7 @@ A continuación se detallan las actividades necesarias para completar la histori
 | [HU-024](historia24)| Alertas de Inventario Bajo | L | | | | |
 | [HU-025](historia25)| Notificación de Alta Prioridad de Inventario | L | | | | |
 | [HU-026](historia26)| Actualización Automática del Inventario | Xl | | | | |
-
+| [HU-027](historia27)| Listar Usuarios| S | x | | | |
 ## Visualización Mockups
 Para más  información sobre la visualización del  de los mockups Ingrese al siguiente Link
 [Link Mockups](https://marvelapp.com/prototype/1bj4b9ce)
