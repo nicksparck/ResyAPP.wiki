@@ -10,23 +10,20 @@
 | HU     | Desarrollador             | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 |--------|--------------------------|------------|------------|--------------------|
 | [HU-001](historia1)  | Nicolás Cruz  | Se inicio la base de datos pero aun esta creado en memoria  | Modificaciones en el código para la creación de nuevos registros  | Pasar la base de datos a una con persistencia, se usara postgres |
-| [HU-002](historia2)  | Nicolás Cruz  | Se hizo modificación para que el usuario quede guardado en la base, se crean las distintas acciones al usuario  | se agrega la información a la base de datos   | Pasar base de datos a una con persistencia para mejorar registros |
+| [HU-002](historia2)  | Juan Manuel Bolivar   | Se hizo modificación para que el usuario quede guardado en la base, se crean las distintas acciones al usuario  | se agrega la información a la base de datos   | Pasar base de datos a una con persistencia para mejorar registros |
 
 
 ---
 
 ## Daily 2. Fecha: 26-03-2025 6:00 pm
-
 **Asistentes:**  
 - [ ] _Juan Manuel Bolívar Mojica_ - Scrum Master  
 - ✅ _Nicolás Cruz_ - Product Owner  
  
-
 | HU     | Desarrollador             | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 |--------|--------------------------|------------|------------|--------------------|
-| [HU-027](historia27)  | Juan Manuel Bolívar Mojica | Implementacion de dependencia thyleaf para usar html en el fronted, implementacion tabla de los usuario mostrando id, nombre, apellido,cedula,  nombre usuario y rol | se agregaron modificaciones en el Entity usuario anadiendo nombre a las colomnas y una nueva colomna llamada rol | Se crear un nuevo controlador para poder usar las dependencia de thyleaf y mostrar la lista de usuario existente en la Postgress |
-| [HU-003](historia3)  | Juan Manuel Bolívar Mojica | - | - | - |
-| [HU-0015](historia15)  | Juan Manuel Bolívar Mojica | - | - | - |
+| [HU-001](historia1)  | Nicolás Cruz  | Se guarda la base de datos en postgres ya manteniendo los usuario creados | Se crea la lógica de back end dejando listo el registro del primer usuario  | Se necesita que este jamás pueda ser borrado |
+| [HU-002](historia2)  | Juan Manuel Bolivar   | Se crea la asignación para los roles de los usuarios que se creen | Se hace la asignación de manera manual de los roles dejando listo el registro en el backend | Falta la validación del usuario ya creado |
 
 ## Daily 3. Fecha: 28-03-2025 3:00 pm
 
@@ -34,9 +31,11 @@
 - [ ] _Juan Manuel Bolívar Mojica_ - Scrum Master  
 - ✅ _Nicolás Cruz_ - Product Owner  
 
-| HU     | Desarrollador   | ¿Qué hice?                              | ¿Qué hago?                                | ¿Qué voy a hacer?                                  |
-|--------|------------------|------------------------------------------|--------------------------------------------|----------------------------------------------------|
-| [HU-009](https://github.com/nicksparck/ResyAPP/wiki/HU-009) | Nicolás Cruz | Se creó la clase `ItemMenu` y estructura básica del menú | Se implementan funciones para modificar y guardar el menú | Conectar con el inventario para manejar stock automáticamente |
+| HU     | Desarrollador             | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
+|--------|--------------------------|------------|------------|--------------------|
+| [HU-022](historia22)  | Nicolás Cruz  | Se creó el sistema de inventario con clase `Ingrediente` y `InventarioManager`  | Se crea la lógica del inventario back end, para agregar productos al inventario | Se necesita que este quede guardado en la base de datos postgres|
+| [HU-011](historia11)  | Juan Manuel Bolivar   |Se hizo modificación de los inventarios |Implementar la disminución y aumento de productos en el inventario | Creación de alertas del inventario por bajo stock |
+
 
 ---
 
