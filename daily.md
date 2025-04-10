@@ -28,8 +28,6 @@
 | [HU-003](historia3)  | Juan Manuel Bolívar Mojica | - | - | - |
 | [HU-0015](historia15)  | Juan Manuel Bolívar Mojica | - | - | - |
 
-# Daily Standups
-
 ## Daily 3. Fecha: 28-03-2025 3:00 pm
 
 **Asistentes:**  
