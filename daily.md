@@ -34,34 +34,5 @@
 | HU     | Desarrollador             | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 |--------|--------------------------|------------|------------|--------------------|
 | [HU-022](historia22)  | Nicolás Cruz  | Se creó el sistema de inventario con clase `Ingrediente` y `InventarioManager`  | Se crea la lógica del inventario back end, para agregar productos al inventario | Se necesita que este quede guardado en la base de datos postgres|
-| [HU-011](historia11)  | Juan Manuel Bolivar   |Se hizo modificación de los inventarios |Implementar la disminución y aumento de productos en el inventario | Creación de alertas del inventario por bajo stock |
-
-
----
-
-## Daily 4. Fecha: 01-04-2025 11:00 am
-
-**Asistentes:**  
-- [ ] _Juan Manuel Bolívar Mojica_ - Scrum Master  
-- ✅ _Nicolás Cruz_ - Product Owner  
-
-| HU     | Desarrollador   | ¿Qué hice?                          | ¿Qué hago?                            | ¿Qué voy a hacer?                                |
-|--------|------------------|--------------------------------------|----------------------------------------|--------------------------------------------------|
-| [HU-010](https://github.com/nicksparck/ResyAPP/wiki/HU-010) | Nicolás Cruz | Se creó el sistema de inventario con clase `Ingrediente` y `InventarioManager` | Se conectan ingredientes con productos del menú | Se prepara la lógica para descontar ingredientes en pedidos |
-
----
-
-## Daily 5. Fecha: 09-04-2025 5:00 pm
-
-**Asistentes:**  
-- [ ] _Juan Manuel Bolívar Mojica_ - Scrum Master  
-- ✅ _Nicolás Cruz_ - Product Owner  
-
-| HU     | Desarrollador   | ¿Qué hice?                            | ¿Qué hago?                              | ¿Qué voy a hacer?                                |
-|--------|------------------|----------------------------------------|------------------------------------------|--------------------------------------------------|
-| [HU-011](https://github.com/nicksparck/ResyAPP/wiki/HU-011) | Nicolás Cruz | Se creó `Pedido`, `Factura`, y `FacturacionService` | Se calcula el total del pedido y se descuenta inventario | Se plantea persistencia con base de datos para guardar facturas |
-
----
----
-
+| [HU-011](historia11)  | Juan Manuel Bolivar   |Se hizo modificación de productos en los inventarios |Implementar la disminución y aumento de la cantidad del stock en los productos del  inventario| Creación de eliminación de productos en el inventario, generación de reportes de bajo stock |
 
