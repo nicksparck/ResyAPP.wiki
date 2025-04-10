@@ -17,8 +17,8 @@
  
 | HU     | Desarrollador             | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 |--------|--------------------------|------------|------------|--------------------|
-| [HU-004](historia4)  | Nicolás Cruz  | Se agrega el modificar usuario | Se crea la lógica de back end dejando listo el modificar usuario  | Se va a empezar con la creación del inventario de productos |
-| [HU-005](historia5)  | Juan Manuel Bolivar   | Se agrega eliminar usuario | Se crea la lógica de back end dejando listo el elminar usuario | Se empezara la gestión de inventario para modificar las cantidades del stock |
+| [HU-005](historia5)  | Nicolás Cruz  | Se agrega el modificar usuario | Se crea la lógica de back end dejando listo el modificar usuario  | Se va a empezar con la creación del inventario de productos |
+| [HU-004](historia4)  | Juan Manuel Bolivar   | Se agrega eliminar usuario | Se crea la lógica de back end dejando listo el elminar usuario | Se empezara la gestión de inventario para modificar las cantidades del stock |
 ## Daily 2. Fecha: 26-03-2025 6:00 pm
 **Asistentes:**  
 - ✅ _Juan Manuel Bolívar Mojica_ - Scrum Master  
