@@ -2,7 +2,7 @@
 
 | Código | HU      | Descripción                           | PHU | Sprint 1 | Responsable         |
 |--------|---------|----------------------------------------|-----|----------|---------------------|
-| HU001  | HU001   | Registro del Primer Administrador      | L   | ✅        | Nicolas Cruz        |
-| HU002  | HU002   | Registro de Otros Usuarios             | M   | ✅        | Juan Manuel Bolívar |
-| HU011  | HU011   | Inicio de Sesión                       | S   | ✅        | Nicolas Cruz        |
-| HU022  | HU-022  | Validación de Usuario Existente        | S   | ✅        | Juan Manuel Bolívar |
+| HU001  | [HU-001](historia1)    | Registro del Primer Administrador      | L   | ✅        | Nicolas Cruz        |
+| HU002  | [HU-002](historia2)    | Registro de Otros Usuarios             | M   | ✅        | Juan Manuel Bolívar |
+| HU011  | [HU-011](historia11)    | Inicio de Sesión                       | S   | ✅        | Nicolas Cruz        |
+| HU022  | [HU-022](historia22)   | Validación de Usuario Existente        | S   | ✅        | Juan Manuel Bolívar |
