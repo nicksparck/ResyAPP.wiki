@@ -5,7 +5,9 @@
 | Nombre | Agregar Productos al Inventario |
 | Descripción| Como administrador, quiero agregar productos al inventario, especificando la cantidad, el nombre y si el producto es alimenticio o no, para gestionar el stock de la aplicación | 
 | Criterios de Aceptación | | 
-| Mockups || 
+| Mockups |
+![image](https://github.com/user-attachments/assets/278882f7-fa77-4f85-a47a-0719119eb526)
+| 
 | Autor | Nicolas Cruz | 
 
 ## Revisión 
