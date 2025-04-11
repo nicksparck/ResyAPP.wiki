@@ -8,7 +8,7 @@
 
 | HU     | Desarrollador             | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 |--------|--------------------------|------------|------------|--------------------|
-| [HU-022](historia22)  | Nicolás Cruz  | Se creó el sistema de inventario con clase `Ingrediente` y `InventarioManager`  | Se crea la lógica del inventario back end, para agregar productos al inventario | Se necesita que este quede guardado en la base de datos postgres|
+| [HU-022](historia22)  | Nicolás Cruz  | Se creó el sistema de inventario con clase `Ingrediente`  | Se crea la lógica del inventario back end, para agregar productos al inventario | Se necesita que este quede guardado en la base de datos postgres|
 | [HU-011](historia11)  | Juan Manuel Bolivar   |Se hizo modificación de productos en los inventarios |Implementar la disminución y aumento de la cantidad del stock en los productos del  inventario| Creación de eliminación de productos en el inventario, generación de reportes de bajo stock |
 ## Daily 3. Fecha: 28-03-2025 7:00 pm
 **Asistentes:**  
