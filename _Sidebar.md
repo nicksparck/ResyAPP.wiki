@@ -8,5 +8,5 @@
 
 --------------------
 * [backlog](backlog)
-* [Sprint-1](sprint1)
+* [Backlog 1](sprint1)
 * [Dialy Sprints](daily)
