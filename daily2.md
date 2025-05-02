@@ -38,5 +38,5 @@
 
 | HU     | Desarrollador             | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer? |
 |--------|--------------------------|------------|------------|--------------------|
-| [HU-001](historia1)  | Nicolás Cruz  | se creo la el componente de la historia 1  | Pasar la base de datos a una con persistencia, se usara postgres |
-| [HU-002](historia2)  | Juan Manuel Bolivar   | Se hizo modificación para que el usuario quede guardado en la base, se crean las distintas acciones al usuario  | se agrega la información a la base de datos   | Pasar base de datos a una con persistencia para mejorar registros |
+| [HU-001](historia1)  | Nicolás Cruz  | se creo componente de la historia 1  | ponerle estilos al backend| modificar  estilos del backend |
+| [HU-002](historia2)  | Juan Manuel Bolivar   | Se creó componente de iniciar otro usuario | intentar conectarse con el backend | fallo en la conexión con render |
