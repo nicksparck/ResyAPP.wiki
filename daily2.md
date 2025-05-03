@@ -1,5 +1,5 @@
 # Daily 2  
-Fecha: 22-03-2025, 3:30 PM
+Fecha: 28-04-2025, 3:30 PM
 
 **Asistentes:**  
 - ✅ _Juan Manuel Bolívar Mojica_ - Scrum Master  
@@ -11,7 +11,7 @@ Fecha: 22-03-2025, 3:30 PM
 | [HU-005](historia5) (Eliminar usuario)  | Juan Manuel Bolívar     | Se resolvió el problema de conexión con Render.             | Probar la eliminación con DeleteMapping.                    | Validar respuesta del backend y manejar errores en el frontend.           |
 
 # Daily 1  
-Fecha: 21-03-2025, 3:30 PM
+Fecha: 25-04-2025, 3:30 PM
 
 **Asistentes:**  
 - ✅ _Juan Manuel Bolívar Mojica_ - Scrum Master  
