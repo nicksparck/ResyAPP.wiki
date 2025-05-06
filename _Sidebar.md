@@ -9,5 +9,6 @@
 --------------------
 * [backlog](backlog)
 * [Backlog 1](sprint1)
+* [Backlog 2](sprint2)
 * [Dialy Sprints 1](daily)
 * [Dialy Sprints 2](daily2)
