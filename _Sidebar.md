@@ -14,5 +14,5 @@
 * [Dialy Sprints 2](daily2)
 
 ----------------------
-* [flutter](https://github.com/JuanManuelB001/fullstack-hy2020.github.io.git)
+* [flutter](flutter)
 ----------------------
