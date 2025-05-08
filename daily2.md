@@ -1,4 +1,15 @@
 
+# Daily 4 
+Fecha: 05-05-2025, 2:00 PM
+
+**Asistentes:**  
+- ✅ _Juan Manuel Bolívar Mojica_ - Scrum Master  
+- ✅ _Nicolás Cruz_ - Product Owner  
+
+| HU     | Desarrollador            | ¿Qué hice?                                                  | ¿Qué hago?                                               | ¿Qué voy a hacer?                                                        |
+|--------|--------------------------|--------------------------------------------------------------|-----------------------------------------------------------|---------------------------------------------------------------------------|
+| [HU-011](historia11) (gestión de inventario) | Nicolás Cruz           | Se une el back end con el diseño  | se busca unir el menú del inventario con "gestión de productos"     |   Se deja listo la HU11 gestion de inventario, falta creación de notificaciones de inventario bajo([HU-012](historia12)) para que funcione la gestión de inventario como es debido     |
+| [HU-022](historia22) (agregar un producto)  | Juan Manuel Bolívar     | Se une el back end con el diseño    |  se busca unir el menú del inventario con   "agregar un producto"        |  se deja listo la HU22 agregar un producto      |
 # Daily 3 
 Fecha: 02-05-2025, 12:00 PM
 
@@ -8,8 +19,8 @@ Fecha: 02-05-2025, 12:00 PM
 
 | HU     | Desarrollador            | ¿Qué hice?                                                  | ¿Qué hago?                                               | ¿Qué voy a hacer?                                                        |
 |--------|--------------------------|--------------------------------------------------------------|-----------------------------------------------------------|---------------------------------------------------------------------------|
-| [HU-001](historia1) (Registro de primer usuario) | Nicolás Cruz           | Se creo el estilo de la aplicación para primer registro  | conectar los diseños de la app entre si para que ciertos botones tenga funionalidad     | Terminar de conectar los botones, hacer el back end se conecte con el front para que todos los botones funcionen      |
-| [HU-002](historia2) (crear un usuario)  | Juan Manuel Bolívar     | Se creo el diseño de la creación de usuarios             | Se conectaron algunos botones para poder cambiar de pantalla en la app           | Conectar el front end con el back end para dejar lista la HU           |
+| [HU-011](historia11) (gestión de inventario) | Nicolás Cruz           | Se crean los diseños del inventario(gestión inventario)  | se crea el diseño del menú del inventario     |   Se necesita conectar el diseño con el back end para generar su funcionalidad     |
+| [HU-022](historia22) (agregar un producto)  | Juan Manuel Bolívar     | Se crean los diseños del inventario(Agregar productos)      |  se crea el diseño de elimina un producto         |  se necesita conectar el diseño con el back end para generar su funcionalidad     |
 
 # Daily 2  
 Fecha: 31-05-2025, 8:00 AM
@@ -20,17 +31,17 @@ Fecha: 31-05-2025, 8:00 AM
 
 | HU     | Desarrollador            | ¿Qué hice?                                                  | ¿Qué hago?                                               | ¿Qué voy a hacer?                                                        |
 |--------|--------------------------|--------------------------------------------------------------|-----------------------------------------------------------|---------------------------------------------------------------------------|
-| [HU-001](historia1) (Registro de primer usuario) | Nicolás Cruz           | Se conecto el front end con el back end teniendo funcionalidad entre botones  | Se esta terminando de poner ciertas funcionalidades para dejar lista la HU    | Terminar las HU de usuarios(eliminar)(modificar) para crear sus diseños, HU1 lista      |
-| [HU-002](historia2) (crear un usuario)  | Juan Manuel Bolívar     | Se conecto el diseño con la funcionalidad            | se realizan pruebas para ver que si quedo bien conectado           |   Terminar las HU de usuarios(eliminar)(modificar) para crear sus diseños, HU2 lista         |
+| [HU-001](historia1) (Registro de primer usuario) | Nicolás Cruz           | se conecto el back end y el diseño con base en local |   se busca conectar la base de datos en render para que funcione sin el postgres   |  se deja terminado la primera parte de la aplicación, registro de primer usuario y login(solo en diseño) dejando listo la HU1  |
+| [HU-002](historia2) (crear un usuario)  | Juan Manuel Bolívar     |    se conecto el back end y el diseño con base en local   |  se busca conectar la base de datos en render para que funcione sin el postgres          |      se deja terminado la pantalla del menú de la app  y pantalla principal(solo en diseño) que conecta con el menú de usuario, dejando listo crear un nuevo usuario terminando HU2 |
 
 # Daily 1  
 Fecha: 25-04-2025, 3:30 PM
-
 **Asistentes:**  
 - ✅ _Juan Manuel Bolívar Mojica_ - Scrum Master  
 - ✅ _Nicolás Cruz_ - Product Owner  
 
-| HU     | Desarrollador            | ¿Qué hice?                                              | ¿Qué hago?                                            | ¿Qué voy a hacer?                                                  |
-|--------|--------------------------|----------------------------------------------------------|--------------------------------------------------------|---------------------------------------------------------------------|
-| [HU-005](historia5) (Modificar usuario) | Nicolás Cruz           | Se creó el componente correspondiente a la historia.    | Aplicar estilos al formulario del backend.             | Refinar los estilos y probar con api testar  para actualizar usuario. |
-| [HU-004](historia4) (Eliminar usuario)  | Juan Manuel Bolívar     | Se desarrolló el componente para eliminar un usuario.   | Intentar conectarse al backend desplegado en Render.   | Corregir errores de conexión con Render y probar DeleteMapping.     |
+| HU     | Desarrollador            | ¿Qué hice?                                                  | ¿Qué hago?                                               | ¿Qué voy a hacer?                                                        |
+|--------|--------------------------|--------------------------------------------------------------|-----------------------------------------------------------|---------------------------------------------------------------------------|
+| [HU-001](historia1) (Registro de primer usuario) | Nicolás Cruz           | Se crea el diseño de la pagina del primer registro  |  se conecta el primer registro con las demás pantallas   |  Conectar el back end con el diseño para sus funcionalidad de los botones y cuadros de texto |
+| [HU-002](historia2) (crear un usuario)  | Juan Manuel Bolívar     |   se crea el diseño de la creación de registro    |   se conecta con las demás pantalla del menu para que se cree la funcionalidad de cambio de pantalla   | Conectar el back end con el diseño para la funcionalidad de los botones y cuadros de texto    |
+
