@@ -1,17 +1,6 @@
-# Daily 4  
-Fecha: 02-05-2025, 1:00 PM
-
-**Asistentes:**  
-- ✅ _Juan Manuel Bolívar Mojica_ - Scrum Master  
-- ✅ _Nicolás Cruz_ - Product Owner  
-
-| HU     | Desarrollador            | ¿Qué hice?                                                  | ¿Qué hago?                                               | ¿Qué voy a hacer?                                                        |
-|--------|--------------------------|--------------------------------------------------------------|-----------------------------------------------------------|---------------------------------------------------------------------------|
-| [HU-005](historia5) (Modificar usuario) | Nicolás Cruz           | Se aplicaron estilos al formulario de modificación.         | Implementar la lógica de modificación con PostMapping.     | Validar la modificación del usuario desde Flutter hacia el backend.       |
-| [HU-004](historia4) (Eliminar usuario)  | Juan Manuel Bolívar     | Se resolvió el problema de conexión con Render.             | Probar la eliminación con DeleteMapping.                    | Validar respuesta del backend y manejar errores en el frontend.           |
 
 # Daily 3  
-Fecha: 31-04-2025, 3:30 PM
+Fecha: 02-05-2025, 3:30 PM
 
 **Asistentes:**  
 - ✅ _Juan Manuel Bolívar Mojica_ - Scrum Master  
