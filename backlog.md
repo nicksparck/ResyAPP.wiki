@@ -17,7 +17,7 @@
 |[HU013](historia13) | Reportes de Ventas | L | | | | | | | |
 | [HU014](historia14)| Cierre de Sesión | S | |x | | | | | |
 |[HU-015](historia15) | Validación de Usuario Existente| S    |x | | | | | | |
-| [HU-016](historia16)| Modificación de Productos del Menú | L | | |x | | | |
+| [HU-016](historia16)| Eliminación de Productos del Menú | L | | |x | | | |
 | [HU-017](historia17)| Generación de Reporte del Menú | M | | | | | | |
 | [HU-018](historia18)|  Notificación de Disponibilidad de Combos | S | | | | | | |
 | [HU-019](historia19)|  Eliminación de Ingredientes | M | | | |x | | |
@@ -29,6 +29,7 @@
 | [HU-025](historia25)| Notificación de Alta Prioridad de Inventario | L | | | | | | |
 | [HU-026](historia26)| Actualización Automática del Inventario | XL | | | | | | |
 | [HU-027](historia27)| Listar Usuarios| S | | | | | | |
+| [HU-028](historia28)| Modificación de Productos del Menú | L | | |x | | | |
 ## Validación de la Historia de usuario Pivote
 |Código | HU | PHU | Horas|
 | - | - |- | - |
@@ -75,7 +76,7 @@ A continuación se detallan las actividades necesarias para completar la histori
 |[HU013](historia13) | Reportes de Ventas | L | 28 | | | | |
 | [HU014](historia14)| Cierre de Sesión | S | 8 | | | | |
 |[HU-015](historia15) | Validación de Usuario Existente|S| | | | | |
-| [HU-016](historia16)| Eliminación y Modificación de Productos del Menú | L | | | | |
+| [HU-016](historia16)| Eliminación de Productos del Menú | L | | | | |
 | [HU-017](historia17)| Generación de Reporte del Menú | M | | | | |
 | [HU-018](historia18)|  Notificación de Disponibilidad de Combos | S | |  | |
 | [HU-019](historia19)|  Eliminación de Ingredientes | M | | | | |
@@ -87,6 +88,7 @@ A continuación se detallan las actividades necesarias para completar la histori
 | [HU-025](historia25)| Notificación de Alta Prioridad de Inventario | L | | | | |
 | [HU-026](historia26)| Actualización Automática del Inventario | Xl | | | | |
 | [HU-027](historia27)| Listar Usuarios| S | x | | | |
+| [HU-016](historia16)| Modificación de Productos del Menú | L | | | | |
 ## Visualización Mockups
 Para más  información sobre la visualización del  de los mockups Ingrese al siguiente Link
 [Link Mockups](https://marvelapp.com/prototype/1bj4b9ce)
