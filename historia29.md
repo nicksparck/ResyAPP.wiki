@@ -4,7 +4,7 @@
 | - | - |
 | Nombre| Agregación de Productos del Menú |
 | Descripcion | Como administrador, quiero poder  agregar productos del menú, incluyendo sus precios, descripciones y ingredientes, para crear un producto. |
-| Criterios | |
+| Criterios | * El sistema debe permitir al administrador registrar nuevos productos con su nombre, precio, ingredientes<br>* El sistema debe validar que el productos si exista previamente.<br>* Si el producto ya existe, debe mostrar un mensaje de agregado.|
 | Mockups| |
 | Autor | Juan Manuel Bolivar Mojica |
 
