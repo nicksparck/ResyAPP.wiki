@@ -35,13 +35,13 @@ Fecha: 31-05-2025, 8:00 AM
 | [HU-002](historia2) (crear un usuario)  | Juan Manuel Bolívar     |    se conecto el back end y el diseño con base en local   |  se busca conectar la base de datos en render para que funcione sin el postgres          |      se deja terminado la pantalla del menú de la app  y pantalla principal(solo en diseño) que conecta con el menú de usuario, dejando listo crear un nuevo usuario terminando HU2 |
 
 # Daily 1  
-Fecha: 25-04-2025, 3:30 PM
+Fecha: 14-05-2025, 8:30 PM
 **Asistentes:**  
 - ✅ _Juan Manuel Bolívar Mojica_ - Scrum Master  
 - ✅ _Nicolás Cruz_ - Product Owner  
 
 | HU     | Desarrollador            | ¿Qué hice?                                                  | ¿Qué hago?                                               | ¿Qué voy a hacer?                                                        |
 |--------|--------------------------|--------------------------------------------------------------|-----------------------------------------------------------|---------------------------------------------------------------------------|
-| [HU-001](historia1) (Registro de primer usuario) | Nicolás Cruz           | Se crea el diseño de la pagina del primer registro  |  se conecta el primer registro con las demás pantallas   |  Conectar el back end con el diseño para sus funcionalidad de los botones y cuadros de texto |
-| [HU-002](historia2) (crear un usuario)  | Juan Manuel Bolívar     |   se crea el diseño de la creación de registro    |   se conecta con las demás pantalla del menu para que se cree la funcionalidad de cambio de pantalla   | Conectar el back end con el diseño para la funcionalidad de los botones y cuadros de texto    |
+| [HU-009](historia9) (Gestión del Menú) | Nicolás Cruz           |    |   |
+| [HU-010](historia10) (Consulta del Menú)  | Juan Manuel Bolívar     |    |      |     |
 
