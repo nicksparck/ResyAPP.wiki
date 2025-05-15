@@ -88,7 +88,7 @@ A continuación se detallan las actividades necesarias para completar la histori
 | [HU-025](historia25)| Notificación de Alta Prioridad de Inventario | L | | | | |
 | [HU-026](historia26)| Actualización Automática del Inventario | Xl | | | | |
 | [HU-027](historia27)| Listar Usuarios| S | x | | | |
-| [HU-016](historia16)| Modificación de Productos del Menú | L | | | | |
+| [HU-028](historia28)| Modificación de Productos del Menú | L | | | | |
 ## Visualización Mockups
 Para más  información sobre la visualización del  de los mockups Ingrese al siguiente Link
 [Link Mockups](https://marvelapp.com/prototype/1bj4b9ce)
