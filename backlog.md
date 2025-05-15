@@ -17,7 +17,7 @@
 |[HU013](historia13) | Reportes de Ventas | L | | | | | | | |
 | [HU014](historia14)| Cierre de Sesión | S | |x | | | | | |
 |[HU-015](historia15) | Validación de Usuario Existente| S    |x | | | | | | |
-| [HU-016](historia16)| Eliminación y Modificación de Productos del Menú | L | | |x | | | |
+| [HU-016](historia16)| Modificación de Productos del Menú | L | | |x | | | |
 | [HU-017](historia17)| Generación de Reporte del Menú | M | | | | | | |
 | [HU-018](historia18)|  Notificación de Disponibilidad de Combos | S | | | | | | |
 | [HU-019](historia19)|  Eliminación de Ingredientes | M | | | |x | | |
