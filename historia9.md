@@ -4,7 +4,7 @@
 | - | - | 
 | Nombre |Gestión del Menú |
 | Descripción| Como administrador, quiero poder agregar, consultar, modificar y eliminar productos del menú para mantenerlo actualizado. | 
-| Criterios de Aceptación | *  El sistema debe permitir agregar nuevos productos con nombre, descripción y precio.<br>* El sistema debe permitir modificar la información de productos existentes.<br>* Si un producto es eliminado, no debe aparecer en el menú disponible para los meseros.<br>* El sistema debe permitir consultar el menú para poder visualizar los productos del menú.| 
+| Criterios de Aceptación | *  El sistema debe permitir agregar nuevos productos con nombre, descripción y precio.<br>* El sistema debe permitir modificar la información de productos existentes.<br>* Si un producto es eliminado, no debe aparecer en el menú disponible para los meseros.<br>* El sistema debe permitir consultar el menú con nombre, descripción y precio para poder visualizar los productos del menú.| 
 | Mockups | ![image](https://github.com/user-attachments/assets/bfbe1a77-4f7d-413b-b483-f5571e56f4d8)| 
 | Autor | Nicolas Cruz | 
 
