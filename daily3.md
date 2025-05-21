@@ -20,8 +20,8 @@ Fecha: 21-05-2025, 9:00 AM
 
 | HU     | Desarrollador            | ¿Qué hice?                                                  | ¿Qué hago?                                               | ¿Qué voy a hacer?                                                        |
 |--------|--------------------------|--------------------------------------------------------------|-----------------------------------------------------------|---------------------------------------------------------------------------|
-| [HU-016](historia16) (Modificar Menú) | Nicolás Cruz           |    |   |
-| [HU-028](historia28) (Eliminar del Menú)  | Juan Manuel Bolívar     |    |      |     |
+| [HU-016](historia16) (Modificar Menú) | Nicolás Cruz           | Se realiza la lógica para  la modificación de usuario  | se realizan los diseños de las pantalla   | falta unir las pantallas con el funcionamiento|
+| [HU-028](historia28) (Eliminar del Menú)  | Juan Manuel Bolívar     |  se realiza el funcionamiento de eliminar | se realiza los diseños de las pantallas     |  falta unir las pantallas con el funcionamiento   |
 
 
 # Daily 2  
@@ -33,8 +33,8 @@ Fecha: 16-05-2025, 7:00 pM
 
 | HU     | Desarrollador            | ¿Qué hice?                                                  | ¿Qué hago?                                               | ¿Qué voy a hacer?                                                        |
 |--------|--------------------------|--------------------------------------------------------------|-----------------------------------------------------------|---------------------------------------------------------------------------|
-| [HU-009](historia9) (Gestión del Menú) | Nicolás Cruz           |    |   |
-| [HU-010](historia10) (Consulta del Menú)  | Juan Manuel Bolívar     |    |      |     |
+| [HU-009](historia9) (Gestión del Menú) | Nicolás Cruz           |  Se hace la unión entre los diseños y su funcionalidad   | se deja lista la conexión con la funcionalidad, HU lista  |Se iniciara nueva historia de usuario, para la modificación del menú |
+| [HU-010](historia10) (Consulta del Menú)  | Juan Manuel Bolívar     |  Se realiza la conexión entre la funcionalidad y el diseño de la pantalla  | Se de ja lista la conexión entre el diseño y la funcionalidad dejando lista la historia de usuario      | Se iniciara con una nueva historia de usuario que es el eliminar menú   |
 
 # Daily 1  
 Fecha: 14-05-2025, 8:30 PM
@@ -45,6 +45,6 @@ Fecha: 14-05-2025, 8:30 PM
 
 | HU     | Desarrollador            | ¿Qué hice?                                                  | ¿Qué hago?                                               | ¿Qué voy a hacer?                                                        |
 |--------|--------------------------|--------------------------------------------------------------|-----------------------------------------------------------|---------------------------------------------------------------------------|
-| [HU-009](historia9) (Gestión del Menú) | Nicolás Cruz           |    |   |
-| [HU-010](historia10) (Consulta del Menú)  | Juan Manuel Bolívar     |    |      |     |
+| [HU-009](historia9) (Gestión del Menú) | Nicolás Cruz           |  Se crea la lógica de la gestión del menú  | se crean los diseños de la gestión del menú  |Se necesita unir el diseño de la gestión del menú con la lógica para que funcione los botones  |
+| [HU-010](historia10) (Consulta del Menú)  | Juan Manuel Bolívar     |  Se crea el listado de productos para poder visualizar los productos agregados |        Se esta creando el diseño para consultar el menú |Se necesita unir la funcionalidad con los botones para dejar funcionando la pantalla  |
 
