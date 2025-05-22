@@ -5,7 +5,7 @@
 | Nombre | Registro de Pedidos |
 | Descripción| Como mesero, quiero poder registrar los pedidos de los clientes seleccionando los productos del menú, para que queden registrados en el sistema. | 
 | Criterios de Aceptación | * El sistema debe permitir seleccionar los productos y la cantidad.<br>* El sistema debe registrar el pedido.<br>* No se pueden modificar pedidos después de ser registrados.| 
-| Mockups | | 
+| Mockups | ![image](https://github.com/user-attachments/assets/f3408dfe-1927-4eca-bac1-a5563614c086)| 
 | Autor | Nicolas Cruz| 
 
 ## Revisión 
