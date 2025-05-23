@@ -5,7 +5,7 @@
 | Nombre | Notificación de Alta Prioridad de Inventario |
 | Descripción| Como administrador, quiero recibir una alerta urgente si un producto del inventario se ha agotado, para que pueda tomar decisiones sobre los pedidos que dependen de ese ingrediente. | 
 | Criterios de Aceptación |* El sistema debe generar una notificación cuando un producto este agotado. <br>* El administrador debe poder revisar todas las alertas de inventario en una sección dedicada. | 
-| Mockups || 
+| Mockups |![image](https://github.com/user-attachments/assets/70155fcb-90b3-4da6-bdb3-0432ae9362f5)| 
 | Autor | Nicolas Cruz | 
 
 ## Revisión 
