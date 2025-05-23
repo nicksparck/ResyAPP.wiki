@@ -5,7 +5,7 @@
 | Nombre | Listar Usuarios |
 | Descripción| Como administrador, quiero listar todos los usuarios que estén presentes en la aplicación, para visualizar id, nombre, apellido, nombre de usuario y rol.| 
 | Criterios de Aceptación |* Se debe mostrar una lista con todos los usuarios registrados en la aplicación.<br>* La lista debe incluir los campos: ID, nombre, apellido, nombre de usuario y rol. | 
-| Mockups |![image](https://github.com/user-attachments/assets/7f72d9ed-69f4-4d8f-bcdb-54bcacd3302f) | 
+| Mockups |![image](https://github.com/user-attachments/assets/37e56693-97a1-45fc-9464-49bd3d5fbcae) | 
 | Autor | Juan Manuel Bolivar Mojica| 
 
 ## Revisión 
