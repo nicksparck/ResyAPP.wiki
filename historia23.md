@@ -4,7 +4,7 @@
 | - | - | 
 | Nombre | Eliminación de Productos del Inventario |
 | Descripción| Como administrador, quiero eliminar productos del inventario que ya no sean necesarios, para mantener actualizado el stock. | 
-| Criterios de Aceptación | | 
+| Criterios de Aceptación |*  El sistema debe permitir al administrador eliminar los productos que se requieran.<br>*  El producto eliminado no se podrá restaurar | 
 | Mockups || 
 | Autor | Nicolas Cruz | 
 
