@@ -9,7 +9,7 @@ Fecha: 23-05-2025, 4:00 PM
 | HU     | Desarrollador            | ¿Qué hice?                                                  | ¿Qué hago?                                               | ¿Qué voy a hacer?                                                        |
 |--------|--------------------------|--------------------------------------------------------------|-----------------------------------------------------------|---------------------------------------------------------------------------|
 | [HU-016](historia16) (Modificar Menú) | Nicolás Cruz           | Se realizan los diseños para las pantallas y la funcionalidad entre pantallas  | se realiza la conexión entre la funcionalidad y el diseño de las pantallas   | Se deja listo el modificar el menu |
-| [HU-028](historia28) (Eliminar del Menú)  | Juan Manuel Bolívar     |  Se realiza los diseños de las pantallas   | se realiza la conexion entre la funcionalidad y la funcionalidad de las pantallas     |   se deja listo el eliminar el usuario  |
+| [HU-028](historia28) (Eliminar del Menú)  | Juan Manuel Bolívar     |  Se realiza los diseños de las pantallas   | se realiza la conexión entre la funcionalidad y el diseño de las pantallas     |   se deja listo el eliminar el usuario  |
 
 # Daily 3 
 Fecha: 21-05-2025, 9:00 AM
