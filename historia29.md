@@ -1,6 +1,6 @@
 # HU024
 
-| Identificador | Hu_029 |
+| Identificador | Hu_024 |
 | - | - |
 | Nombre| Agregación de Productos del Menú |
 | Descripcion | Como administrador, quiero poder  agregar productos del menú, incluyendo sus precios, descripciones y ingredientes, para crear un producto. |
